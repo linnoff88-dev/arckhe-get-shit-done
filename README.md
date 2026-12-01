@@ -1,5 +1,3 @@
-**Idiomas:** [Português](README.pt.md)
-
 [![arckhe-get-shit-done — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-get-shit-done/)
 
 > [!WARNING]
