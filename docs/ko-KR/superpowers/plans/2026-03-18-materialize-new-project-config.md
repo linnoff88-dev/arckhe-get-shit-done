@@ -577,10 +577,10 @@ TMP=$(mktemp -d)
 cd "$TMP"
 
 # Step 1 시뮬레이션: init new-project가 반환하는 내용
-node /Users/diego/Dev/arckhe-get-shit-done/arckhe-get-shit-done/bin/gsd-tools.cjs init new-project --cwd "$TMP"
+node /Users/diego/Dev/arckhe-get-shit-done/bin/gsd-tools.cjs init new-project --cwd "$TMP"
 
 # Step 5 시뮬레이션: 전체 config 생성
-node /Users/diego/Dev/arckhe-get-shit-done/arckhe-get-shit-done/bin/gsd-tools.cjs config-new-project '{
+node /Users/diego/Dev/arckhe-get-shit-done/bin/gsd-tools.cjs config-new-project '{
   "mode": "interactive",
   "granularity": "standard",
   "parallelization": true,
@@ -610,11 +610,11 @@ rm -rf "$TMP"
 TMP=$(mktemp -d)
 CHOICES='{"mode":"yolo","granularity":"coarse"}'
 
-node /Users/diego/Dev/arckhe-get-shit-done/arckhe-get-shit-done/bin/gsd-tools.cjs config-new-project "$CHOICES" --cwd "$TMP"
+node /Users/diego/Dev/arckhe-get-shit-done/bin/gsd-tools.cjs config-new-project "$CHOICES" --cwd "$TMP"
 FIRST=$(cat "$TMP/.planning/config.json")
 
 # 두 번째 호출은 no-op이어야 함
-node /Users/diego/Dev/arckhe-get-shit-done/arckhe-get-shit-done/bin/gsd-tools.cjs config-new-project "$CHOICES" --cwd "$TMP"
+node /Users/diego/Dev/arckhe-get-shit-done/bin/gsd-tools.cjs config-new-project "$CHOICES" --cwd "$TMP"
 SECOND=$(cat "$TMP/.planning/config.json")
 
 [ "$FIRST" = "$SECOND" ] && echo "IDEMPOTENT: OK" || echo "IDEMPOTENT: FAIL"
@@ -627,17 +627,17 @@ rm -rf "$TMP"
 
 ```bash
 TMP=$(mktemp -d)
-node /Users/diego/Dev/arckhe-get-shit-done/arckhe-get-shit-done/bin/gsd-tools.cjs config-new-project '{
+node /Users/diego/Dev/arckhe-get-shit-done/bin/gsd-tools.cjs config-new-project '{
   "mode":"yolo","granularity":"standard","parallelization":true,"commit_docs":true,
   "model_profile":"balanced",
   "workflow":{"research":true,"plan_check":false,"verifier":true,"nyquist_validation":true}
 }' --cwd "$TMP"
 
 # loadConfig는 plan_check(중첩된 workflow.plan_check로)를 올바르게 읽어야 함
-node /Users/diego/Dev/arckhe-get-shit-done/arckhe-get-shit-done/bin/gsd-tools.cjs config-get workflow.plan_check --cwd "$TMP"
+node /Users/diego/Dev/arckhe-get-shit-done/bin/gsd-tools.cjs config-get workflow.plan_check --cwd "$TMP"
 # 예상: false
 
-node /Users/diego/Dev/arckhe-get-shit-done/arckhe-get-shit-done/bin/gsd-tools.cjs config-get git.branching_strategy --cwd "$TMP"
+node /Users/diego/Dev/arckhe-get-shit-done/bin/gsd-tools.cjs config-get git.branching_strategy --cwd "$TMP"
 # 예상: "none"
 
 rm -rf "$TMP"

@@ -1,4 +1,6 @@
-﻿> [!WARNING]
+[![arckhe-get-shit-done — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-get-shit-done/)
+
+> [!WARNING]
 > **WORKAROUND FOR MISSING NPM UNTIL WE CAN PUBLISH AGAIN**
 > `npx get-shit-done-cc@latest` is currently unavailable. Install or update directly from source:
 > ```bash
@@ -10,17 +12,11 @@
 
 # GET SHIT DONE
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
-
-**English** Â· [Português](README.pt-BR.md) Â· [ç®€ä½“ä¸­æ–‡](README.zh-CN.md) Â· [æ—¥æœ¬èªž](README.ja-JP.md) Â· [í•œêµ­ì–´](README.ko-KR.md)
+**English** · [Português](README.pt-BR.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md)
 
 **A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code, OpenCode, Gemini CLI, Kilo, Codex, Copilot, Cursor, Windsurf, Antigravity, and Augment.**
 
-**Solves context rot â€” the quality degradation that happens as Claude fills its context window.**
+**Solves context rot — the quality degradation that happens as Claude fills its context window.**
 
 [![npm version](https://img.shields.io/npm/v/get-shit-done-cc?style=for-the-badge&logo=npm&logoColor=white&color=CB3837)](https://www.npmjs.com/package/get-shit-done-cc)
 [![npm downloads](https://img.shields.io/npm/dm/get-shit-done-cc?style=for-the-badge&logo=npm&logoColor=white&color=CB3837)](https://www.npmjs.com/package/get-shit-done-cc)
@@ -47,7 +43,7 @@ npx get-shit-done-cc@latest
 
 *"If you know clearly what you want, this WILL build it for you. No bs."*
 
-*"I've done SpecKit, OpenSpec and Taskmaster â€” this has produced the best results for me."*
+*"I've done SpecKit, OpenSpec and Taskmaster — this has produced the best results for me."*
 
 *"By far the most powerful addition to my Claude Code. Nothing over-engineered. Literally just gets shit done."*
 
@@ -55,7 +51,7 @@ npx get-shit-done-cc@latest
 
 **Trusted by engineers at Amazon, Google, Shopify, and Webflow.**
 
-[Why I Built This](#why-i-built-this) Â· [How It Works](#how-it-works) Â· [Commands](#commands) Â· [Why It Works](#why-it-works) Â· [User Guide](docs/USER-GUIDE.md)
+[Why I Built This](#why-i-built-this) · [How It Works](#how-it-works) · [Commands](#commands) · [Why It Works](#why-it-works) · [User Guide](docs/USER-GUIDE.md)
 
 </div>
 
@@ -63,7 +59,7 @@ npx get-shit-done-cc@latest
 
 ## Why I Built This
 
-I'm a solo developer. I don't write code â€” Claude Code does.
+I'm a solo developer. I don't write code — Claude Code does.
 
 Other spec-driven development tools exist; BMAD, Speckit... But they all seem to make things way more complicated than they need to be (sprint ceremonies, story points, stakeholder syncs, retrospectives, Jira workflows) or lack real big picture understanding of what you're building. I'm not a 50-person software company. I don't want to play enterprise theater. I'm just a creative person trying to build great things that work.
 
@@ -73,7 +69,7 @@ The system gives Claude everything it needs to do the work *and* verify it. I tr
 
 That's what this is. No enterprise roleplay bullshit. Just an incredibly effective system for building cool stuff consistently using Claude Code.
 
-â€” **Tê‚CHES**
+— **TÂCHES**
 
 ---
 
@@ -85,7 +81,7 @@ GSD fixes that. It's the context engineering layer that makes Claude Code reliab
 
 ## Who This Is For
 
-People who want to describe what they want and have it built correctly â€” without pretending they're running a 50-person engineering org.
+People who want to describe what they want and have it built correctly — without pretending they're running a 50-person engineering org.
 
 Built-in quality gates catch real problems: schema drift detection flags ORM changes missing migrations, security enforcement anchors verification to threat models, and scope reduction detection prevents the planner from silently dropping your requirements.
 
@@ -98,8 +94,8 @@ npx get-shit-done-cc@latest
 ```
 
 The installer prompts you to choose:
-1. **Runtime** â€” Claude Code, OpenCode, Gemini, Kilo, Codex, Copilot, Cursor, Windsurf, Antigravity, Augment, or all (interactive multi-select â€” pick multiple runtimes in a single install session)
-2. **Location** â€” Global (all projects) or local (current project only)
+1. **Runtime** — Claude Code, OpenCode, Gemini, Kilo, Codex, Copilot, Cursor, Windsurf, Antigravity, Augment, or all (interactive multi-select — pick multiple runtimes in a single install session)
+2. **Location** — Global (all projects) or local (current project only)
 
 Verify with:
 - Claude Code / Gemini / Copilot / Antigravity: `/gsd:help`
@@ -181,7 +177,7 @@ npm run build:hooks
 node bin/install.js --claude --local
 ```
 
-The `build:hooks` step is required â€” it compiles hook sources into `hooks/dist/` which the installer copies from. Without it, hooks won't be installed and you'll get hook errors in Claude Code. (The npm release handles this automatically via `prepublishOnly`.)
+The `build:hooks` step is required — it compiles hook sources into `hooks/dist/` which the installer copies from. Without it, hooks won't be installed and you'll get hook errors in Claude Code. (The npm release handles this automatically via `prepublishOnly`.)
 
 Installs to `./.claude/` for testing modifications before contributing.
 
@@ -196,7 +192,7 @@ claude --dangerously-skip-permissions
 ```
 
 > [!TIP]
-> This is how GSD is intended to be used â€” stopping to approve `date` and `git commit` 50 times defeats the purpose.
+> This is how GSD is intended to be used — stopping to approve `date` and `git commit` 50 times defeats the purpose.
 
 <details>
 <summary><strong>Alternative: Granular Permissions</strong></summary>
@@ -235,7 +231,7 @@ If you prefer not to use that flag, add this to your project's `.claude/settings
 
 ## How It Works
 
-> **Already have code?** Run `/gsd:map-codebase` first. It spawns parallel agents to analyze your stack, architecture, conventions, and concerns. Then `/gsd:new-project` knows your codebase â€” questions focus on what you're adding, and planning automatically loads your patterns.
+> **Already have code?** Run `/gsd:map-codebase` first. It spawns parallel agents to analyze your stack, architecture, conventions, and concerns. Then `/gsd:new-project` knows your codebase — questions focus on what you're adding, and planning automatically loads your patterns.
 
 ### 1. Initialize Project
 
@@ -245,10 +241,10 @@ If you prefer not to use that flag, add this to your project's `.claude/settings
 
 One command, one flow. The system:
 
-1. **Questions** â€” Asks until it understands your idea completely (goals, constraints, tech preferences, edge cases)
-2. **Research** â€” Spawns parallel agents to investigate the domain (optional but recommended)
-3. **Requirements** â€” Extracts what's v1, v2, and out of scope
-4. **Roadmap** â€” Creates phases mapped to requirements
+1. **Questions** — Asks until it understands your idea completely (goals, constraints, tech preferences, edge cases)
+2. **Research** — Spawns parallel agents to investigate the domain (optional but recommended)
+3. **Requirements** — Extracts what's v1, v2, and out of scope
+4. **Roadmap** — Creates phases mapped to requirements
 
 You approve the roadmap. Now you're ready to build.
 
@@ -268,15 +264,15 @@ Your roadmap has a sentence or two per phase. That's not enough context to build
 
 The system analyzes the phase and identifies gray areas based on what's being built:
 
-- **Visual features** â†’ Layout, density, interactions, empty states
-- **APIs/CLIs** â†’ Response format, flags, error handling, verbosity
-- **Content systems** â†’ Structure, tone, depth, flow
-- **Organization tasks** â†’ Grouping criteria, naming, duplicates, exceptions
+- **Visual features** → Layout, density, interactions, empty states
+- **APIs/CLIs** → Response format, flags, error handling, verbosity
+- **Content systems** → Structure, tone, depth, flow
+- **Organization tasks** → Grouping criteria, naming, duplicates, exceptions
 
-For each area you select, it asks until you're satisfied. The output â€” `CONTEXT.md` â€” feeds directly into the next two steps:
+For each area you select, it asks until you're satisfied. The output — `CONTEXT.md` — feeds directly into the next two steps:
 
-1. **Researcher reads it** â€” Knows what patterns to investigate ("user wants card layout" â†’ research card component libraries)
-2. **Planner reads it** â€” Knows what decisions are locked ("infinite scroll decided" â†’ plan includes scroll handling)
+1. **Researcher reads it** — Knows what patterns to investigate ("user wants card layout" → research card component libraries)
+2. **Planner reads it** — Knows what decisions are locked ("infinite scroll decided" → plan includes scroll handling)
 
 The deeper you go here, the more the system builds what you actually want. Skip it and you get reasonable defaults. Use it and you get *your* vision.
 
@@ -294,9 +290,9 @@ The deeper you go here, the more the system builds what you actually want. Skip 
 
 The system:
 
-1. **Researches** â€” Investigates how to implement this phase, guided by your CONTEXT.md decisions
-2. **Plans** â€” Creates 2-3 atomic task plans with XML structure
-3. **Verifies** â€” Checks plans against requirements, loops until they pass
+1. **Researches** — Investigates how to implement this phase, guided by your CONTEXT.md decisions
+2. **Plans** — Creates 2-3 atomic task plans with XML structure
+3. **Verifies** — Checks plans against requirements, loops until they pass
 
 Each plan is small enough to execute in a fresh context window. No degradation, no "I'll be more concise now."
 
@@ -312,10 +308,10 @@ Each plan is small enough to execute in a fresh context window. No degradation, 
 
 The system:
 
-1. **Runs plans in waves** â€” Parallel where possible, sequential when dependent
-2. **Fresh context per plan** â€” 200k tokens purely for implementation, zero accumulated garbage
-3. **Commits per task** â€” Every task gets its own atomic commit
-4. **Verifies against goals** â€” Checks the codebase delivers what the phase promised
+1. **Runs plans in waves** — Parallel where possible, sequential when dependent
+2. **Fresh context per plan** — 200k tokens purely for implementation, zero accumulated garbage
+3. **Commits per task** — Every task gets its own atomic commit
+4. **Verifies against goals** — Checks the codebase delivers what the phase promised
 
 Walk away, come back to completed work with clean git history.
 
@@ -324,30 +320,30 @@ Walk away, come back to completed work with clean git history.
 Plans are grouped into "waves" based on dependencies. Within each wave, plans run in parallel. Waves run sequentially.
 
 ```
-â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
-â”‚  PHASE EXECUTION                                                   â”‚
-â”œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤
-â”‚                                                                    â”‚
-â”‚  WAVE 1 (parallel)          WAVE 2 (parallel)          WAVE 3      â”‚
-â”‚  â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â” â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”    â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â” â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”    â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â” â”‚
-â”‚  â”‚ Plan 01 â”‚ â”‚ Plan 02 â”‚ â†’  â”‚ Plan 03 â”‚ â”‚ Plan 04 â”‚ â†’  â”‚ Plan 05 â”‚ â”‚
-â”‚  â”‚         â”‚ â”‚         â”‚    â”‚         â”‚ â”‚         â”‚    â”‚         â”‚ â”‚
-â”‚  â”‚ User    â”‚ â”‚ Product â”‚    â”‚ Orders  â”‚ â”‚ Cart    â”‚    â”‚ Checkoutâ”‚ â”‚
-â”‚  â”‚ Model   â”‚ â”‚ Model   â”‚    â”‚ API     â”‚ â”‚ API     â”‚    â”‚ UI      â”‚ â”‚
-â”‚  â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜ â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜    â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜ â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜    â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜ â”‚
-â”‚       â”‚           â”‚              â†‘           â†‘              â†‘      â”‚
-â”‚       â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜              â”‚      â”‚
-â”‚              Dependencies: Plan 03 needs Plan 01            â”‚      â”‚
-â”‚                          Plan 04 needs Plan 02              â”‚      â”‚
-â”‚                          Plan 05 needs Plans 03 + 04        â”‚      â”‚
-â”‚                                                                    â”‚
-â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+┌────────────────────────────────────────────────────────────────────┐
+│  PHASE EXECUTION                                                   │
+├────────────────────────────────────────────────────────────────────┤
+│                                                                    │
+│  WAVE 1 (parallel)          WAVE 2 (parallel)          WAVE 3      │
+│  ┌─────────┐ ┌─────────┐    ┌─────────┐ ┌─────────┐    ┌─────────┐ │
+│  │ Plan 01 │ │ Plan 02 │ →  │ Plan 03 │ │ Plan 04 │ →  │ Plan 05 │ │
+│  │         │ │         │    │         │ │         │    │         │ │
+│  │ User    │ │ Product │    │ Orders  │ │ Cart    │    │ Checkout│ │
+│  │ Model   │ │ Model   │    │ API     │ │ API     │    │ UI      │ │
+│  └─────────┘ └─────────┘    └─────────┘ └─────────┘    └─────────┘ │
+│       │           │              ↑           ↑              ↑      │
+│       └───────────┴──────────────┴───────────┘              │      │
+│              Dependencies: Plan 03 needs Plan 01            │      │
+│                          Plan 04 needs Plan 02              │      │
+│                          Plan 05 needs Plans 03 + 04        │      │
+│                                                                    │
+└────────────────────────────────────────────────────────────────────┘
 ```
 
 **Why waves matter:**
-- Independent plans â†’ Same wave â†’ Run in parallel
-- Dependent plans â†’ Later wave â†’ Wait for dependencies
-- File conflicts â†’ Sequential plans or same plan
+- Independent plans → Same wave → Run in parallel
+- Dependent plans → Later wave → Wait for dependencies
+- File conflicts → Sequential plans or same plan
 
 This is why "vertical slices" (Plan 01: User feature end-to-end) parallelize better than "horizontal layers" (Plan 01: All models, Plan 02: All APIs).
 
@@ -367,18 +363,18 @@ Automated verification checks that code exists and tests pass. But does the feat
 
 The system:
 
-1. **Extracts testable deliverables** â€” What you should be able to do now
-2. **Walks you through one at a time** â€” "Can you log in with email?" Yes/no, or describe what's wrong
-3. **Diagnoses failures automatically** â€” Spawns debug agents to find root causes
-4. **Creates verified fix plans** â€” Ready for immediate re-execution
+1. **Extracts testable deliverables** — What you should be able to do now
+2. **Walks you through one at a time** — "Can you log in with email?" Yes/no, or describe what's wrong
+3. **Diagnoses failures automatically** — Spawns debug agents to find root causes
+4. **Creates verified fix plans** — Ready for immediate re-execution
 
-If everything passes, you move on. If something's broken, you don't manually debug â€” you just run `/gsd:execute-phase` again with the fix plans it created.
+If everything passes, you move on. If something's broken, you don't manually debug — you just run `/gsd:execute-phase` again with the fix plans it created.
 
 **Creates:** `{phase_num}-UAT.md`, fix plans if issues found
 
 ---
 
-### 6. Repeat â†’ Ship â†’ Complete â†’ Next Milestone
+### 6. Repeat → Ship → Complete → Next Milestone
 
 ```
 /gsd:discuss-phase 2
@@ -397,7 +393,7 @@ Or let GSD figure out the next step automatically:
 /gsd:next                    # Auto-detect and run next step
 ```
 
-Loop **discuss â†’ plan â†’ execute â†’ verify â†’ ship** until milestone complete.
+Loop **discuss → plan → execute → verify → ship** until milestone complete.
 
 If you want faster intake during discussion, use `/gsd:discuss-phase <n> --batch` to answer a small grouped set of questions at once instead of one-by-one. Use `--chain` to auto-chain discuss into plan+execute without stopping between steps.
 
@@ -405,7 +401,7 @@ Each phase gets your input (discuss), proper research (plan), clean execution (e
 
 When all phases are done, `/gsd:complete-milestone` archives the milestone and tags the release.
 
-Then `/gsd:new-milestone` starts the next version â€” same flow as `new-project` but for your existing codebase. You describe what you want to build next, the system researches the domain, you scope requirements, and it creates a fresh roadmap. Each milestone is a clean cycle: define â†’ build â†’ ship.
+Then `/gsd:new-milestone` starts the next version — same flow as `new-project` but for your existing codebase. You describe what you want to build next, the system researches the domain, you scope requirements, and it creates a fresh roadmap. Each milestone is a clean cycle: define → build → ship.
 
 ---
 
@@ -419,15 +415,15 @@ Then `/gsd:new-milestone` starts the next version â€” same flow as `new-pro
 
 Quick mode gives you GSD guarantees (atomic commits, state tracking) with a faster path:
 
-- **Same agents** â€” Planner + executor, same quality
-- **Skips optional steps** â€” No research, no plan checker, no verifier by default
-- **Separate tracking** â€” Lives in `.planning/quick/`, not phases
+- **Same agents** — Planner + executor, same quality
+- **Skips optional steps** — No research, no plan checker, no verifier by default
+- **Separate tracking** — Lives in `.planning/quick/`, not phases
 
 **`--discuss` flag:** Lightweight discussion to surface gray areas before planning.
 
 **`--research` flag:** Spawns a focused researcher before planning. Investigates implementation approaches, library options, and pitfalls. Use when you're unsure how to approach a task.
 
-**`--full` flag:** Enables all phases â€” discussion + research + plan-checking + verification. The full GSD pipeline in quick-task form.
+**`--full` flag:** Enables all phases — discussion + research + plan-checking + verification. The full GSD pipeline in quick-task form.
 
 **`--validate` flag:** Enables plan-checking + post-execution verification only (the previous `--full` behavior).
 
@@ -456,7 +452,7 @@ GSD handles it for you:
 | `research/` | Ecosystem knowledge (stack, features, architecture, pitfalls) |
 | `REQUIREMENTS.md` | Scoped v1/v2 requirements with phase traceability |
 | `ROADMAP.md` | Where you're going, what's done |
-| `STATE.md` | Decisions, blockers, position â€” memory across sessions |
+| `STATE.md` | Decisions, blockers, position — memory across sessions |
 | `PLAN.md` | Atomic task with XML structure, verification steps |
 | `SUMMARY.md` | What happened, what changed, committed to history |
 | `todos/` | Captured ideas and tasks for later work |
@@ -498,7 +494,7 @@ Every stage uses the same pattern: a thin orchestrator spawns specialized agents
 
 The orchestrator never does heavy lifting. It spawns agents, waits, integrates results.
 
-**The result:** You can run an entire phase â€” deep research, multiple plans created and verified, thousands of lines of code written across parallel executors, automated verification against goals â€” and your main context window stays at 30-40%. The work happens in fresh subagent contexts. Your session stays fast and responsive.
+**The result:** You can run an entire phase — deep research, multiple plans created and verified, thousands of lines of code written across parallel executors, automated verification against goals — and your main context window stays at 30-40%. The work happens in fresh subagent contexts. Your session stays fast and responsive.
 
 ### Atomic Git Commits
 
@@ -533,17 +529,17 @@ You're never locked in. The system adapts.
 
 | Command | What it does |
 |---------|--------------|
-| `/gsd:new-project [--auto]` | Full initialization: questions â†’ research â†’ requirements â†’ roadmap |
+| `/gsd:new-project [--auto]` | Full initialization: questions → research → requirements → roadmap |
 | `/gsd:discuss-phase [N] [--auto] [--analyze] [--chain]` | Capture implementation decisions before planning (`--analyze` adds trade-off analysis, `--chain` auto-chains into plan+execute) |
 | `/gsd:plan-phase [N] [--auto] [--reviews]` | Research + plan + verify for a phase (`--reviews` loads codebase review findings) |
 | `/gsd:execute-phase <N>` | Execute all plans in parallel waves, verify when complete |
-| `/gsd:verify-work [N]` | Manual user acceptance testing Â¹ |
+| `/gsd:verify-work [N]` | Manual user acceptance testing ¹ |
 | `/gsd:ship [N] [--draft]` | Create PR from verified phase work with auto-generated body |
 | `/gsd:next` | Automatically advance to the next logical workflow step |
-| `/gsd:fast <text>` | Inline trivial tasks â€” skips planning entirely, executes immediately |
+| `/gsd:fast <text>` | Inline trivial tasks — skips planning entirely, executes immediately |
 | `/gsd:audit-milestone` | Verify milestone achieved its definition of done |
 | `/gsd:complete-milestone` | Archive milestone, tag release |
-| `/gsd:new-milestone [name]` | Start next version: questions â†’ research â†’ requirements â†’ roadmap |
+| `/gsd:new-milestone [name]` | Start next version: questions → research → requirements → roadmap |
 | `/gsd:forensics [desc]` | Post-mortem investigation of failed workflow runs (diagnoses stuck loops, missing artifacts, git anomalies) |
 | `/gsd:milestone-summary [version]` | Generate comprehensive project summary for team onboarding and review |
 
@@ -619,17 +615,17 @@ You're never locked in. The system adapts.
 | `/gsd:review` | Cross-AI peer review of current phase or branch |
 | `/gsd:secure-phase [N]` | Security enforcement with threat-model-anchored verification |
 | `/gsd:pr-branch` | Create clean PR branch filtering `.planning/` commits |
-| `/gsd:audit-uat` | Audit verification debt â€” find phases missing UAT |
+| `/gsd:audit-uat` | Audit verification debt — find phases missing UAT |
 | `/gsd:docs-update` | Verified documentation generation with doc-writer and doc-verifier agents |
 
 ### Backlog & Threads
 
 | Command | What it does |
 |---------|--------------|
-| `/gsd:plant-seed <idea>` | Capture forward-looking ideas with trigger conditions â€” surfaces at the right milestone |
+| `/gsd:plant-seed <idea>` | Capture forward-looking ideas with trigger conditions — surfaces at the right milestone |
 | `/gsd:add-backlog <desc>` | Add idea to backlog parking lot (999.x numbering, outside active sequence) |
 | `/gsd:review-backlog` | Review and promote backlog items to active milestone or remove stale entries |
-| `/gsd:thread [name]` | Persistent context threads â€” lightweight cross-session knowledge for work spanning multiple sessions |
+| `/gsd:thread [name]` | Persistent context threads — lightweight cross-session knowledge for work spanning multiple sessions |
 
 ### Utilities
 
@@ -641,13 +637,13 @@ You're never locked in. The system adapts.
 | `/gsd:check-todos` | List pending todos |
 | `/gsd:debug [desc]` | Systematic debugging with persistent state |
 | `/gsd:do <text>` | Route freeform text to the right GSD command automatically |
-| `/gsd:note <text>` | Zero-friction idea capture â€” append, list, or promote notes to todos |
+| `/gsd:note <text>` | Zero-friction idea capture — append, list, or promote notes to todos |
 | `/gsd:quick [--full] [--validate] [--discuss] [--research]` | Execute ad-hoc task with GSD guarantees (`--full` enables all phases, `--validate` adds plan-checking and verification, `--discuss` gathers context first, `--research` investigates approaches before planning) |
 | `/gsd:health [--repair]` | Validate `.planning/` directory integrity, auto-repair with `--repair` |
-| `/gsd:stats` | Display project statistics â€” phases, plans, requirements, git metrics |
+| `/gsd:stats` | Display project statistics — phases, plans, requirements, git metrics |
 | `/gsd:profile-user [--questionnaire] [--refresh]` | Generate developer behavioral profile from session analysis for personalized responses |
 
-<sup>Â¹ Contributed by reddit user OracleGreyBeard</sup>
+<sup>¹ Contributed by reddit user OracleGreyBeard</sup>
 
 ---
 
@@ -660,7 +656,7 @@ GSD stores project settings in `.planning/config.json`. Configure during `/gsd:n
 | Setting | Options | Default | What it controls |
 |---------|---------|---------|------------------|
 | `mode` | `yolo`, `interactive` | `interactive` | Auto-approve vs confirm at each step |
-| `granularity` | `coarse`, `standard`, `fine` | `standard` | Phase granularity â€” how finely scope is sliced (phases ê— plans) |
+| `granularity` | `coarse`, `standard`, `fine` | `standard` | Phase granularity — how finely scope is sliced (phases × plans) |
 | `project_code` | string | `""` | Prefix phase directories with a project code |
 
 ### Model Profiles
@@ -692,7 +688,7 @@ These spawn additional agents during planning/execution. They improve quality bu
 | `workflow.research` | `true` | Researches domain before planning each phase |
 | `workflow.plan_check` | `true` | Verifies plans achieve phase goals before execution |
 | `workflow.verifier` | `true` | Confirms must-haves were delivered after execution |
-| `workflow.auto_advance` | `false` | Auto-chain discuss â†’ plan â†’ execute without stopping |
+| `workflow.auto_advance` | `false` | Auto-chain discuss → plan → execute without stopping |
 | `workflow.research_before_questions` | `false` | Run research before discussion questions instead of after |
 | `workflow.discuss_mode` | `'discuss'` | Discussion mode: `discuss` (interview), `assumptions` (codebase-first) |
 | `workflow.skip_discuss` | `false` | Skip discuss-phase in autonomous mode |
@@ -732,9 +728,9 @@ Control how GSD handles branches during execution.
 | `git.milestone_branch_template` | string | `gsd/{milestone}-{slug}` | Template for milestone branches |
 
 **Strategies:**
-- **`none`** â€” Commits to current branch (default GSD behavior)
-- **`phase`** â€” Creates a branch per phase, merges at phase completion
-- **`milestone`** â€” Creates one branch for entire milestone, merges at completion
+- **`none`** — Commits to current branch (default GSD behavior)
+- **`phase`** — Creates a branch per phase, merges at phase completion
+- **`milestone`** — Creates one branch for entire milestone, merges at completion
 
 At milestone completion, GSD offers squash merge (recommended) or merge with history.
 
@@ -746,12 +742,12 @@ At milestone completion, GSD offers squash merge (recommended) or merge with his
 
 GSD includes defense-in-depth security since v1.27:
 
-- **Path traversal prevention** â€” All user-supplied file paths (`--text-file`, `--prd`) are validated to resolve within the project directory
-- **Prompt injection detection** â€” Centralized `security.cjs` module scans for injection patterns in user-supplied text before it enters planning artifacts
-- **PreToolUse prompt guard hook** â€” `gsd-prompt-guard` scans writes to `.planning/` for embedded injection vectors (advisory, not blocking)
-- **Safe JSON parsing** â€” Malformed `--fields` arguments are caught before they corrupt state
-- **Shell argument validation** â€” User text is sanitized before shell interpolation
-- **CI-ready injection scanner** â€” `prompt-injection-scan.test.cjs` scans all agent/workflow/command files for embedded injection vectors
+- **Path traversal prevention** — All user-supplied file paths (`--text-file`, `--prd`) are validated to resolve within the project directory
+- **Prompt injection detection** — Centralized `security.cjs` module scans for injection patterns in user-supplied text before it enters planning artifacts
+- **PreToolUse prompt guard hook** — `gsd-prompt-guard` scans writes to `.planning/` for embedded injection vectors (advisory, not blocking)
+- **Safe JSON parsing** — Malformed `--fields` arguments are caught before they corrupt state
+- **Shell argument validation** — User text is sanitized before shell interpolation
+- **CI-ready injection scanner** — `prompt-injection-scan.test.cjs` scans all agent/workflow/command files for embedded injection vectors
 
 > [!NOTE]
 > Because GSD generates markdown files that become LLM system prompts, any user-controlled text flowing into planning artifacts is a potential indirect prompt injection vector. These protections are designed to catch such vectors at multiple layers.
@@ -878,11 +874,4 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 **Claude Code is powerful. GSD makes it reliable.**
 
-</div>
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
 </div>
