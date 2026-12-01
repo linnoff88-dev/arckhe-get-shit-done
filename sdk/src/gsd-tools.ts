@@ -32,7 +32,7 @@ export class GSDToolsError extends Error {
 
 const DEFAULT_TIMEOUT_MS = 30_000;
 const BUNDLED_GSD_TOOLS_PATH = fileURLToPath(
-  new URL('../../get-shit-done/bin/gsd-tools.cjs', import.meta.url),
+  new URL('../../arckhe-get-shit-done/bin/gsd-tools.cjs', import.meta.url),
 );
 
 export class GSDTools {

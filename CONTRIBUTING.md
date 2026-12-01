@@ -180,7 +180,7 @@ npm run test:coverage
 
 ```
 bin/install.js          — Installer (multi-runtime)
-get-shit-done/
+arckhe-get-shit-done/
   bin/lib/              — Core library modules (.cjs)
   workflows/            — Workflow definitions (.md)
   references/           — Reference documentation (.md)

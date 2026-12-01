@@ -23,9 +23,9 @@
     "url": "git+https://github.com/gsd-build/get-shit-done.git",
     "directory": "sdk"
   },
-  "homepage": "https://github.com/gsd-build/get-shit-done/tree/main/sdk",
+  "homepage": "https://github.com/gsd-build/arckhe-get-shit-done/tree/main/sdk",
   "bugs": {
-    "url": "https://github.com/gsd-build/get-shit-done/issues"
+    "url": "https://github.com/gsd-build/arckhe-get-shit-done/issues"
   },
   "author": "TÂCHES",
   "license": "MIT",

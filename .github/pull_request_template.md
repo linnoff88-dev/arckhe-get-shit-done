@@ -1,7 +1,7 @@
 ## Linked Issue
 
 > **Required.** PRs without a linked issue are closed without review.
-> Open an issue first if one doesn't exist: https://github.com/gsd-build/get-shit-done/issues/new/choose
+> Open an issue first if one doesn't exist: https://github.com/gsd-build/arckhe-get-shit-done/issues/new/choose
 
 Closes #
 

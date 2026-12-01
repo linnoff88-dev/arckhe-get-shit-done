@@ -7,7 +7,7 @@ import { tmpdir, homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 
 const BUNDLED_GSD_TOOLS_PATH = fileURLToPath(
-  new URL('../../get-shit-done/bin/gsd-tools.cjs', import.meta.url),
+  new URL('../../arckhe-get-shit-done/bin/gsd-tools.cjs', import.meta.url),
 );
 
 describe('GSDTools', () => {

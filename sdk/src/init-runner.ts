@@ -621,7 +621,7 @@ export class InitRunner {
   /**
    * Read a file from the GSD templates directory.
    * Tries sdk/prompts/{relativePath} first (headless versions), then
-   * falls back to GSD-1 originals (~/.claude/get-shit-done/).
+   * falls back to GSD-1 originals (~/.claude/arckhe-get-shit-done/).
    */
   private async readGSDFile(relativePath: string): Promise<string> {
     // Try SDK prompts dir first (headless versions)

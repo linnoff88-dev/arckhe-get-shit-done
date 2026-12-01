@@ -12,7 +12,7 @@ Read all files referenced by the invoking prompt's execution_context before star
 Detect whether GSD is installed locally or globally by checking both locations and validating install integrity.
 
 First, derive `PREFERRED_CONFIG_DIR` and `PREFERRED_RUNTIME` from the invoking prompt's `execution_context` path:
-- If the path contains `/get-shit-done/workflows/update.md`, strip that suffix and store the remainder as `PREFERRED_CONFIG_DIR`
+- If the path contains `/arckhe-get-shit-done/workflows/update.md`, strip that suffix and store the remainder as `PREFERRED_CONFIG_DIR`
 - Path contains `/.codex/` -> `codex`
 - Path contains `/.gemini/` -> `gemini`
 - Path contains `/.config/kilo/` or `/.kilo/`, or `PREFERRED_CONFIG_DIR` contains `kilo.json` / `kilo.jsonc` -> `kilo`
@@ -76,7 +76,7 @@ fi
 # If execution_context already points at an installed config dir, trust it first.
 # This covers custom --config-dir installs that do not live under the default
 # runtime directories.
-if [ -n "$PREFERRED_CONFIG_DIR" ] && { [ -f "$PREFERRED_CONFIG_DIR/get-shit-done/VERSION" ] || [ -f "$PREFERRED_CONFIG_DIR/get-shit-done/workflows/update.md" ]; }; then
+if [ -n "$PREFERRED_CONFIG_DIR" ] && { [ -f "$PREFERRED_CONFIG_DIR/arckhe-get-shit-done/VERSION" ] || [ -f "$PREFERRED_CONFIG_DIR/arckhe-get-shit-done/workflows/update.md" ]; }; then
   INSTALL_SCOPE="GLOBAL"
   for dir in .claude .config/opencode .opencode .gemini .config/kilo .kilo .codex; do
     resolved_local="$(cd "./$dir" 2>/dev/null && pwd)"
@@ -86,8 +86,8 @@ if [ -n "$PREFERRED_CONFIG_DIR" ] && { [ -f "$PREFERRED_CONFIG_DIR/get-shit-done
     fi
   done
 
-  if [ -f "$PREFERRED_CONFIG_DIR/get-shit-done/VERSION" ] && grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+' "$PREFERRED_CONFIG_DIR/get-shit-done/VERSION"; then
-    INSTALLED_VERSION="$(cat "$PREFERRED_CONFIG_DIR/get-shit-done/VERSION")"
+  if [ -f "$PREFERRED_CONFIG_DIR/arckhe-get-shit-done/VERSION" ] && grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+' "$PREFERRED_CONFIG_DIR/arckhe-get-shit-done/VERSION"; then
+    INSTALLED_VERSION="$(cat "$PREFERRED_CONFIG_DIR/arckhe-get-shit-done/VERSION")"
   else
     INSTALLED_VERSION="0.0.0"
   fi
@@ -156,10 +156,10 @@ LOCAL_VERSION_FILE="" LOCAL_MARKER_FILE="" LOCAL_DIR="" LOCAL_RUNTIME=""
 for entry in "${ORDERED_RUNTIME_DIRS[@]}"; do
   runtime="${entry%%:*}"
   dir="${entry#*:}"
-  if [ -f "./$dir/get-shit-done/VERSION" ] || [ -f "./$dir/get-shit-done/workflows/update.md" ]; then
+  if [ -f "./$dir/arckhe-get-shit-done/VERSION" ] || [ -f "./$dir/arckhe-get-shit-done/workflows/update.md" ]; then
     LOCAL_RUNTIME="$runtime"
-    LOCAL_VERSION_FILE="./$dir/get-shit-done/VERSION"
-    LOCAL_MARKER_FILE="./$dir/get-shit-done/workflows/update.md"
+    LOCAL_VERSION_FILE="./$dir/arckhe-get-shit-done/VERSION"
+    LOCAL_MARKER_FILE="./$dir/arckhe-get-shit-done/workflows/update.md"
     LOCAL_DIR="$(cd "./$dir" 2>/dev/null && pwd)"
     break
   fi
@@ -169,10 +169,10 @@ GLOBAL_VERSION_FILE="" GLOBAL_MARKER_FILE="" GLOBAL_DIR="" GLOBAL_RUNTIME=""
 for entry in "${ORDERED_ENV_RUNTIME_DIRS[@]}"; do
   runtime="${entry%%:*}"
   dir="${entry#*:}"
-  if [ -f "$dir/get-shit-done/VERSION" ] || [ -f "$dir/get-shit-done/workflows/update.md" ]; then
+  if [ -f "$dir/arckhe-get-shit-done/VERSION" ] || [ -f "$dir/arckhe-get-shit-done/workflows/update.md" ]; then
     GLOBAL_RUNTIME="$runtime"
-    GLOBAL_VERSION_FILE="$dir/get-shit-done/VERSION"
-    GLOBAL_MARKER_FILE="$dir/get-shit-done/workflows/update.md"
+    GLOBAL_VERSION_FILE="$dir/arckhe-get-shit-done/VERSION"
+    GLOBAL_MARKER_FILE="$dir/arckhe-get-shit-done/workflows/update.md"
     GLOBAL_DIR="$(cd "$dir" 2>/dev/null && pwd)"
     break
   fi
@@ -182,10 +182,10 @@ if [ -z "$GLOBAL_RUNTIME" ]; then
   for entry in "${ORDERED_RUNTIME_DIRS[@]}"; do
     runtime="${entry%%:*}"
     dir="${entry#*:}"
-    if [ -f "$HOME/$dir/get-shit-done/VERSION" ] || [ -f "$HOME/$dir/get-shit-done/workflows/update.md" ]; then
+    if [ -f "$HOME/$dir/arckhe-get-shit-done/VERSION" ] || [ -f "$HOME/$dir/arckhe-get-shit-done/workflows/update.md" ]; then
       GLOBAL_RUNTIME="$runtime"
-      GLOBAL_VERSION_FILE="$HOME/$dir/get-shit-done/VERSION"
-      GLOBAL_MARKER_FILE="$HOME/$dir/get-shit-done/workflows/update.md"
+      GLOBAL_VERSION_FILE="$HOME/$dir/arckhe-get-shit-done/VERSION"
+      GLOBAL_MARKER_FILE="$HOME/$dir/arckhe-get-shit-done/workflows/update.md"
       GLOBAL_DIR="$(cd "$HOME/$dir" 2>/dev/null && pwd)"
       break
     fi
@@ -325,7 +325,7 @@ Exit.
 
 ⚠️  **Note:** The installer performs a clean install of GSD folders:
 - `commands/gsd/` will be wiped and replaced
-- `get-shit-done/` will be wiped and replaced
+- `arckhe-get-shit-done/` will be wiped and replaced
 - `agents/gsd-*` files will be replaced
 
 (Paths are relative to detected runtime install location:
@@ -439,7 +439,7 @@ Format completion message (changelog was already shown in confirmation step):
 
 ⚠️  Restart your runtime to pick up the new commands.
 
-[View full changelog](https://github.com/gsd-build/get-shit-done/blob/main/CHANGELOG.md)
+[View full changelog](https://github.com/gsd-build/arckhe-get-shit-done/blob/main/CHANGELOG.md)
 ```
 </step>
 
