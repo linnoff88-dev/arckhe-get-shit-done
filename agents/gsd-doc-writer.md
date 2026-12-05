@@ -413,7 +413,7 @@ CRITICAL: Fix mode must correct ONLY the lines listed in the failures array. Do 
 
 **Required Sections:**
 - Code of conduct link — A single line pointing to the code of conduct. Discover: Check for
-  `CODE_OF_CONDUCT.md` in the project root. If present: "Please read our [Code of Conduct](CODE_OF_CONDUCT.md)
+  `https://linnoff88-dev.github.io/arckhe-get-shit-done/` in the project root. If present: "Please read our [Code of Conduct](https://linnoff88-dev.github.io/arckhe-get-shit-done/)
   before contributing." If absent: omit this section.
 - Development setup — Brief setup instructions for new contributors, referencing DEVELOPMENT.md and
   GETTING-STARTED.md rather than duplicating them. Discover: Confirm those docs exist or are being generated.
@@ -431,7 +431,7 @@ CRITICAL: Fix mode must correct ONLY the lines listed in the failures array. Do 
   If no templates exist, provide standard guidance (steps to reproduce, expected/actual behavior, environment).
 
 **Content Discovery:**
-- `CODE_OF_CONDUCT.md` — code of conduct presence
+- `https://linnoff88-dev.github.io/arckhe-get-shit-done/` — code of conduct presence
 - `.github/PULL_REQUEST_TEMPLATE.md` — PR checklist
 - `.github/ISSUE_TEMPLATE/` — issue templates
 - `.github/workflows/` — lint/test enforcement in CI

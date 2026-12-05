@@ -1,116 +1,41 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>arckhe-get-shit-done — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-get-shit-done/capa/favicon.ico" type="image/x-icon">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
-.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
-.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
-.nav a:hover{border-color:#6C67BD;color:#6C67BD}
-.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
-.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
-.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
-.wrap p{margin:.8rem 0}
-.wrap strong{color:#AA85B1}
-.wrap a{color:#697B93}
-.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
-.wrap li{margin:.4rem 0}
-pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
-code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
-th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
-td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
-img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
-.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
-.rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>arckhe-get-shit-done</h1><p>&gt; WORKAROUND FOR MISSING NPM UNTIL WE CAN PUBLISH AGAIN</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-get-shit-done/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-get-shit-done/guia/">Guia</a></div>
-<div class="wrap">
-<p><a href="capa/capa.png">![arckhe-get-shit-done — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-get-shit-done/)</p>
-<p>> [!WARNING]</p>
-<p>> <strong>WORKAROUND FOR MISSING NPM UNTIL WE CAN PUBLISH AGAIN</strong></p>
-<p>> <code>npx get-shit-done-cc@latest</code> is currently unavailable. Install or update directly from source:</p>
-<p>> <code>`</code>bash</p>
-<p>> git pull --rebase origin main && node scripts/build-hooks.js && node bin/install.js --claude --global</p>
-<p>> <code>`</code></p>
-<p>> See <strong><a href="docs/manual-update.md">docs/manual-update.md</a></strong> for full instructions and all runtime flags.</p>
-<p><div align="center"></p>
-<h1>GET SHIT DONE</h1>
-<p><strong>English</strong> · <a href="README.pt-BR.md">Português</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a></p>
-<p><strong>A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code, OpenCode, Gemini CLI, Kilo, Codex, Copilot, Cursor, Windsurf, Antigravity, and Augment.</strong></p>
-<p><strong>Solves context rot — the quality degradation that happens as Claude fills its context window.</strong></p>
-<p><a href="https://img.shields.io/npm/v/get-shit-done-cc?style=for-the-badge&logo=npm&logoColor=white&color=CB3837">![npm version</a>](https://www.npmjs.com/package/get-shit-done-cc)</p>
-<p><a href="https://img.shields.io/npm/dm/get-shit-done-cc?style=for-the-badge&logo=npm&logoColor=white&color=CB3837">![npm downloads</a>](https://www.npmjs.com/package/get-shit-done-cc)</p>
-<p><a href="https://img.shields.io/github/actions/workflow/status/gsd-build/arckhe-get-shit-done/test.yml?branch=main&style=for-the-badge&logo=github&label=Tests">![Tests</a>](https://github.com/gsd-build/arckhe-get-shit-done/actions/workflows/test.yml)</p>
-<p><a href="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white">![Discord</a>](https://discord.gg/gsd)</p>
-<p><a href="https://img.shields.io/badge/X-@gsd__foundation-000000?style=for-the-badge&logo=x&logoColor=white">![X (Twitter)</a>](https://x.com/gsd_foundation)</p>
-<p><a href="https://img.shields.io/badge/$GSD-Dexscreener-1C1C1C?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgZmlsbD0iIzAwRkYwMCIvPjwvc3ZnPg==&logoColor=00FF00">![$GSD Token</a>](https://dexscreener.com/solana/dwudwjvan7bzkw9zwlbyv6kspdlvhwzrqy6ebk8xzxkv)</p>
-<p><a href="https://img.shields.io/github/stars/gsd-build/get-shit-done?style=for-the-badge&logo=github&color=181717">![GitHub stars</a>](https://github.com/gsd-build/get-shit-done)</p>
-<p><a href="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge">![License</a>](LICENSE)</p>
-<p><br></p>
-<pre>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>arckhe-get-shit-done — ARCKHÉ AI</title> <link rel="icon" href="https://linnoff88-dev.github.io/arckhe-get-shit-done/capa/favicon.ico" type="image/x-icon"> <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6c67bd,#697b93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#aa85b1;margin:1rem auto;max-width:700px}.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697b93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}.nav a:hover{border-color:#6c67bd;color:#6c67bd}.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}.wrap h2{color:#6c67bd;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}.wrap h3{color:#aa85b1;font-size:1.05rem;margin:1rem 0 .5rem}.wrap p{margin:.8rem 0}.wrap strong{color:#aa85b1}.wrap a{color:#697b93}.wrap ol,.wrap ul{margin:.8rem 0 .8rem 1.3rem}.wrap li{margin:.4rem 0}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#aa85b1;font-size:.9em}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}th{background:#14141f;color:#6c67bd;text-align:left;padding:.6rem;border:1px solid #26263a}td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697b93}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="hero"><h1>arckhe-get-shit-done</h1><p>&gt; WORKAROUND FOR MISSING NPM UNTIL WE CAN PUBLISH AGAIN</p></div> <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-get-shit-done/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-get-shit-done/guia/">Guia</a></div> <div class="wrap"> <p><a href="capa/capa.png">![arckhe-get-shit-done — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-get-shit-done/)</p> <p>> [!WARNING]</p> <p>> <strong>WORKAROUND FOR MISSING NPM UNTIL WE CAN PUBLISH AGAIN</strong></p> <p>> <code>npx get-shit-done-cc@latest</code> is currently unavailable. Install or update directly from source:</p> <p>> <code>`</code>bash</p> <p>> git pull --rebase origin main && node scripts/build-hooks.js && node bin/install.js --claude --global</p> <p>> <code>`</code></p> <p>> See <strong><a href="docs/manual-update.md">docs/manual-update.md</a></strong> for full instructions and all runtime flags.</p> <p></p><div align="center"><p></p> <h1>GET SHIT DONE</h1> <p><strong>English</strong> · <a href="README.pt-BR.md">Português</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a></p> <p><strong>A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code, OpenCode, Gemini CLI, Kilo, Codex, Copilot, Cursor, Windsurf, Antigravity, and Augment.</strong></p> <p><strong>Solves context rot — the quality degradation that happens as Claude fills its context window.</strong></p> <p><a href="https://img.shields.io/npm/v/get-shit-done-cc?style=for-the-badge&logo=npm&logoColor=white&color=CB3837">![npm version</a>](https://www.npmjs.com/package/get-shit-done-cc)</p> <p><a href="https://img.shields.io/npm/dm/get-shit-done-cc?style=for-the-badge&logo=npm&logoColor=white&color=CB3837">![npm downloads</a>](https://www.npmjs.com/package/get-shit-done-cc)</p> <p><a href="https://img.shields.io/github/actions/workflow/status/gsd-build/arckhe-get-shit-done/test.yml?branch=main&style=for-the-badge&logo=github&label=Tests">![Tests</a>](https://github.com/gsd-build/arckhe-get-shit-done/actions/workflows/test.yml)</p> <p><a href="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white">![Discord</a>](https://discord.gg/gsd)</p> <p><a href="https://img.shields.io/badge/X-@gsd__foundation-000000?style=for-the-badge&logo=x&logoColor=white">![X (Twitter)</a>](https://x.com/gsd_foundation)</p> <p><a href="https://img.shields.io/badge/$GSD-Dexscreener-1C1C1C?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgZmlsbD0iIzAwRkYwMCIvPjwvc3ZnPg==&logoColor=00FF00">![$GSD Token</a>](https://dexscreener.com/solana/dwudwjvan7bzkw9zwlbyv6kspdlvhwzrqy6ebk8xzxkv)</p> <p><a href="https://img.shields.io/github/stars/gsd-build/get-shit-done?style=for-the-badge&logo=github&color=181717">![GitHub stars</a>](https://github.com/gsd-build/get-shit-done)</p> <p><a href="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge">![License</a>](LICENSE)</p> <p><br></p> <pre>
 npx get-shit-done-cc@latest
-</pre>
-<p><strong>Works on Mac, Windows, and Linux.</strong></p>
-<p><br></p>
-<p>!<a href="assets/terminal.svg">GSD Install</a></p>
-<p><br></p>
-<p>*"If you know clearly what you want, this WILL build it for you. No bs."*</p>
-<p>*"I've done SpecKit, OpenSpec and Taskmaster — this has produced the best results for me."*</p>
-<p>*"By far the most powerful addition to my Claude Code. Nothing over-engineered. Literally just gets shit done."*</p>
-<p><br></p>
-<p><strong>Trusted by engineers at Amazon, Google, Shopify, and Webflow.</strong></p>
-<p><a href="#why-i-built-this">Why I Built This</a> · <a href="#how-it-works">How It Works</a> · <a href="#commands">Commands</a> · <a href="#why-it-works">Why It Works</a> · <a href="docs/USER-GUIDE.md">User Guide</a></p>
-<p></div></p>
-<p>---</p>
-<h2>Why I Built This</h2>
-<p>I'm a solo developer. I don't write code — Claude Code does.</p>
-<p>Other spec-driven development tools exist; BMAD, Speckit... But they all seem to make things way more complicated than they need to be (sprint ceremonies, story points, stakeholder syncs, retrospectives, Jira workflows) or lack real big picture understanding of what you're building. I'm not a 50-person software company. I don't want to play enterprise theater. I'm just a creative person trying to build great things that work.</p>
-<p>So I built GSD. The complexity is in the system, not in your workflow. Behind the scenes: context engineering, XML prompt formatting, subagent orchestration, state management. What you see: a few commands that just work.</p>
-<p>The system gives Claude everything it needs to do the work *and* verify it. I trust the workflow. It just does a good job.</p>
-<p>That's what this is. No enterprise roleplay bullshit. Just an incredibly effective system for building cool stuff consistently using Claude Code.</p>
-<p>— <strong>TÂCHES</strong></p>
-<p>---</p>
-<p>Vibecoding has a bad reputation. You describe what you want, AI generates code, and you get inconsistent garbage that falls apart at scale.</p>
-<p>GSD fixes that. It's the context engineering layer that makes Claude Code reliable. Describe your idea, let the system extract everything it needs to know, and let Claude Code get to work.</p>
-<p>---</p>
-<h2>Who This Is For</h2>
-<p>People who want to describe what they want and have it built correctly — without pretending they're running a 50-person engineering org.</p>
-<p>Built-in quality gates catch real problems: schema drift detection flags ORM changes missing migrations, security enforcement anchors verification to threat models, and scope reduction detection prevents the planner from silently dropping your requirements.</p>
-<p>---</p>
-<h2>Getting Started</h2>
-<pre>
+</pre> <p><strong>Works on Mac, Windows, and Linux.</strong></p> <p><br></p> <p>!<a href="assets/terminal.svg">GSD Install</a></p> <p><br></p> <p>*"If you know clearly what you want, this WILL build it for you. No bs."*</p> <p>*"I've done SpecKit, OpenSpec and Taskmaster — this has produced the best results for me."*</p> <p>*"By far the most powerful addition to my Claude Code. Nothing over-engineered. Literally just gets shit done."*</p> <p><br></p> <p><strong>Trusted by engineers at Amazon, Google, Shopify, and Webflow.</strong></p> <p><a href="#why-i-built-this">Why I Built This</a> · <a href="#how-it-works">How It Works</a> · <a href="#commands">Commands</a> · <a href="#why-it-works">Why It Works</a> · <a href="docs/USER-GUIDE.md">User Guide</a></p> <p></p></div><p></p> <p>---</p> <h2>Why I Built This</h2> <p>I'm a solo developer. I don't write code — Claude Code does.</p> <p>Other spec-driven development tools exist; BMAD, Speckit... But they all seem to make things way more complicated than they need to be (sprint ceremonies, story points, stakeholder syncs, retrospectives, Jira workflows) or lack real big picture understanding of what you're building. I'm not a 50-person software company. I don't want to play enterprise theater. I'm just a creative person trying to build great things that work.</p> <p>So I built GSD. The complexity is in the system, not in your workflow. Behind the scenes: context engineering, XML prompt formatting, subagent orchestration, state management. What you see: a few commands that just work.</p> <p>The system gives Claude everything it needs to do the work *and* verify it. I trust the workflow. It just does a good job.</p> <p>That's what this is. No enterprise roleplay bullshit. Just an incredibly effective system for building cool stuff consistently using Claude Code.</p> <p>— <strong>TÂCHES</strong></p> <p>---</p> <p>Vibecoding has a bad reputation. You describe what you want, AI generates code, and you get inconsistent garbage that falls apart at scale.</p> <p>GSD fixes that. It's the context engineering layer that makes Claude Code reliable. Describe your idea, let the system extract everything it needs to know, and let Claude Code get to work.</p> <p>---</p> <h2>Who This Is For</h2> <p>People who want to describe what they want and have it built correctly — without pretending they're running a 50-person engineering org.</p> <p>Built-in quality gates catch real problems: schema drift detection flags ORM changes missing migrations, security enforcement anchors verification to threat models, and scope reduction detection prevents the planner from silently dropping your requirements.</p> <p>---</p> <h2>Getting Started</h2> <pre>
 npx get-shit-done-cc@latest
-</pre>
-<p>The installer prompts you to choose:</p>
-<p>1. <strong>Runtime</strong> — Claude Code, OpenCode, Gemini, Kilo, Codex, Copilot, Cursor, Windsurf, Antigravity, Augment, or all (interactive multi-select — pick multiple runtimes in a single install session)</p>
-<p>2. <strong>Location</strong> — Global (all projects) or local (current project only)</p>
-<p>Verify with:</p>
-<ul>
-<li>Claude Code / Gemini / Copilot / Antigravity: <code>/gsd:help</code></li>
-<li>OpenCode / Kilo / Augment: <code>/gsd-help</code></li>
-<li>Codex: <code>$gsd-help</code></li>
-</ul>
-<p>> [!NOTE]</p>
-<p>> Claude Code 2.1.88+ and Codex install as skills (<code>skills/gsd-*/SKILL.md</code>). Older Claude Code versions use <code>commands/gsd/</code>. The installer handles this automatically.</p>
-<h3>Staying Updated</h3>
-<p>GSD evolves fast. Update periodically:</p>
-<pre>
+</pre> <p>The installer prompts you to choose:</p> <p>1. <strong>Runtime</strong> — Claude Code, OpenCode, Gemini, Kilo, Codex, Copilot, Cursor, Windsurf, Antigravity, Augment, or all (interactive multi-select — pick multiple runtimes in a single install session)</p> <p>2. <strong>Location</strong> — Global (all projects) or local (current project only)</p> <p>Verify with:</p> <ul> <li>Claude Code / Gemini / Copilot / Antigravity: <code>/gsd:help</code></li> <li>OpenCode / Kilo / Augment: <code>/gsd-help</code></li> <li>Codex: <code>$gsd-help</code></li> </ul> <p>> [!NOTE]</p> <p>> Claude Code 2.1.88+ and Codex install as skills (<code>skills/gsd-*/SKILL.md</code>). Older Claude Code versions use <code>commands/gsd/</code>. The installer handles this automatically.</p> <h3>Staying Updated</h3> <p>GSD evolves fast. Update periodically:</p> <pre>
 npx get-shit-done-cc@latest
-</pre>
-<p><details></p>
-<p><summary><strong>Non-interactive Install (Docker, CI, Scripts)</strong></summary></p>
-<pre>
+</pre> <p></p><details><p></p> <p></p><summary><strong>Non-interactive Install (Docker, CI, Scripts)</strong></summary><p></p> <pre>
 # Claude Code
 npx get-shit-done-cc --claude --global   # Install to ~/.claude/
 npx get-shit-done-cc --claude --local    # Install to ./.claude/
@@ -151,34 +76,14 @@ npx get-shit-done-cc --augment --local      # Install to ./.augment/
 
 # All runtimes
 npx get-shit-done-cc --all --global      # Install to all directories
-</pre>
-<p>Use <code>--global</code> (<code>-g</code>) or <code>--local</code> (<code>-l</code>) to skip the location prompt.</p>
-<p>Use <code>--claude</code>, <code>--opencode</code>, <code>--gemini</code>, <code>--kilo</code>, <code>--codex</code>, <code>--copilot</code>, <code>--cursor</code>, <code>--windsurf</code>, <code>--antigravity</code>, <code>--augment</code>, or <code>--all</code> to skip the runtime prompt.</p>
-<p>Use <code>--sdk</code> to also install the GSD SDK CLI (<code>gsd-sdk</code>) for headless autonomous execution.</p>
-<p></details></p>
-<p><details></p>
-<p><summary><strong>Development Installation</strong></summary></p>
-<p>Clone the repository, build hooks, and run the installer locally:</p>
-<pre>
+</pre> <p>Use <code>--global</code> (<code>-g</code>) or <code>--local</code> (<code>-l</code>) to skip the location prompt.</p> <p>Use <code>--claude</code>, <code>--opencode</code>, <code>--gemini</code>, <code>--kilo</code>, <code>--codex</code>, <code>--copilot</code>, <code>--cursor</code>, <code>--windsurf</code>, <code>--antigravity</code>, <code>--augment</code>, or <code>--all</code> to skip the runtime prompt.</p> <p>Use <code>--sdk</code> to also install the GSD SDK CLI (<code>gsd-sdk</code>) for headless autonomous execution.</p> <p></p></details><p></p> <p></p><details><p></p> <p></p><summary><strong>Development Installation</strong></summary><p></p> <p>Clone the repository, build hooks, and run the installer locally:</p> <pre>
 git clone https://github.com/gsd-build/get-shit-done.git
 cd get-shit-done
 npm run build:hooks
 node bin/install.js --claude --local
-</pre>
-<p>The <code>build:hooks</code> step is required — it compiles hook sources into <code>hooks/dist/</code> which the installer copies from. Without it, hooks won't be installed and you'll get hook errors in Claude Code. (The npm release handles this automatically via <code>prepublishOnly</code>.)</p>
-<p>Installs to <code>./.claude/</code> for testing modifications before contributing.</p>
-<p></details></p>
-<h3>Recommended: Skip Permissions Mode</h3>
-<p>GSD is designed for frictionless automation. Run Claude Code with:</p>
-<pre>
+</pre> <p>The <code>build:hooks</code> step is required — it compiles hook sources into <code>hooks/dist/</code> which the installer copies from. Without it, hooks won't be installed and you'll get hook errors in Claude Code. (The npm release handles this automatically via <code>prepublishOnly</code>.)</p> <p>Installs to <code>./.claude/</code> for testing modifications before contributing.</p> <p></p></details><p></p> <h3>Recommended: Skip Permissions Mode</h3> <p>GSD is designed for frictionless automation. Run Claude Code with:</p> <pre>
 claude --dangerously-skip-permissions
-</pre>
-<p>> [!TIP]</p>
-<p>> This is how GSD is intended to be used — stopping to approve <code>date</code> and <code>git commit</code> 50 times defeats the purpose.</p>
-<p><details></p>
-<p><summary><strong>Alternative: Granular Permissions</strong></summary></p>
-<p>If you prefer not to use that flag, add this to your project's <code>.claude/settings.json</code>:</p>
-<pre>
+</pre> <p>> [!TIP]</p> <p>> This is how GSD is intended to be used — stopping to approve <code>date</code> and <code>git commit</code> 50 times defeats the purpose.</p> <p></p><details><p></p> <p></p><summary><strong>Alternative: Granular Permissions</strong></summary><p></p> <p>If you prefer not to use that flag, add this to your project's <code>.claude/settings.json</code>:</p> <pre>
 {
   &quot;permissions&quot;: {
     &quot;allow&quot;: [
@@ -202,67 +107,15 @@ claude --dangerously-skip-permissions
     ]
   }
 }
-</pre>
-<p></details></p>
-<p>---</p>
-<h2>How It Works</h2>
-<p>> <strong>Already have code?</strong> Run <code>/gsd:map-codebase</code> first. It spawns parallel agents to analyze your stack, architecture, conventions, and concerns. Then <code>/gsd:new-project</code> knows your codebase — questions focus on what you're adding, and planning automatically loads your patterns.</p>
-<h3>1. Initialize Project</h3>
-<pre>
+</pre> <p></p></details><p></p> <p>---</p> <h2>How It Works</h2> <p>> <strong>Already have code?</strong> Run <code>/gsd:map-codebase</code> first. It spawns parallel agents to analyze your stack, architecture, conventions, and concerns. Then <code>/gsd:new-project</code> knows your codebase — questions focus on what you're adding, and planning automatically loads your patterns.</p> <h3>1. Initialize Project</h3> <pre>
 /gsd:new-project
-</pre>
-<p>One command, one flow. The system:</p>
-<p>1. <strong>Questions</strong> — Asks until it understands your idea completely (goals, constraints, tech preferences, edge cases)</p>
-<p>2. <strong>Research</strong> — Spawns parallel agents to investigate the domain (optional but recommended)</p>
-<p>3. <strong>Requirements</strong> — Extracts what's v1, v2, and out of scope</p>
-<p>4. <strong>Roadmap</strong> — Creates phases mapped to requirements</p>
-<p>You approve the roadmap. Now you're ready to build.</p>
-<p><strong>Creates:</strong> <code>PROJECT.md</code>, <code>REQUIREMENTS.md</code>, <code>ROADMAP.md</code>, <code>STATE.md</code>, <code>.planning/research/</code></p>
-<p>---</p>
-<h3>2. Discuss Phase</h3>
-<pre>
+</pre> <p>One command, one flow. The system:</p> <p>1. <strong>Questions</strong> — Asks until it understands your idea completely (goals, constraints, tech preferences, edge cases)</p> <p>2. <strong>Research</strong> — Spawns parallel agents to investigate the domain (optional but recommended)</p> <p>3. <strong>Requirements</strong> — Extracts what's v1, v2, and out of scope</p> <p>4. <strong>Roadmap</strong> — Creates phases mapped to requirements</p> <p>You approve the roadmap. Now you're ready to build.</p> <p><strong>Creates:</strong> <code>PROJECT.md</code>, <code>REQUIREMENTS.md</code>, <code>ROADMAP.md</code>, <code>STATE.md</code>, <code>.planning/research/</code></p> <p>---</p> <h3>2. Discuss Phase</h3> <pre>
 /gsd:discuss-phase 1
-</pre>
-<p><strong>This is where you shape the implementation.</strong></p>
-<p>Your roadmap has a sentence or two per phase. That's not enough context to build something the way *you* imagine it. This step captures your preferences before anything gets researched or planned.</p>
-<p>The system analyzes the phase and identifies gray areas based on what's being built:</p>
-<ul>
-<li><strong>Visual features</strong> → Layout, density, interactions, empty states</li>
-<li><strong>APIs/CLIs</strong> → Response format, flags, error handling, verbosity</li>
-<li><strong>Content systems</strong> → Structure, tone, depth, flow</li>
-<li><strong>Organization tasks</strong> → Grouping criteria, naming, duplicates, exceptions</li>
-</ul>
-<p>For each area you select, it asks until you're satisfied. The output — <code>CONTEXT.md</code> — feeds directly into the next two steps:</p>
-<p>1. <strong>Researcher reads it</strong> — Knows what patterns to investigate ("user wants card layout" → research card component libraries)</p>
-<p>2. <strong>Planner reads it</strong> — Knows what decisions are locked ("infinite scroll decided" → plan includes scroll handling)</p>
-<p>The deeper you go here, the more the system builds what you actually want. Skip it and you get reasonable defaults. Use it and you get *your* vision.</p>
-<p><strong>Creates:</strong> <code>{phase_num}-CONTEXT.md</code></p>
-<p>> <strong>Assumptions Mode:</strong> Prefer codebase analysis over questions? Set <code>workflow.discuss_mode</code> to <code>assumptions</code> in <code>/gsd:settings</code>. The system reads your code, surfaces what it would do and why, and only asks you to correct what's wrong. See <a href="docs/workflow-discuss-mode.md">Discuss Mode</a>.</p>
-<p>---</p>
-<h3>3. Plan Phase</h3>
-<pre>
+</pre> <p><strong>This is where you shape the implementation.</strong></p> <p>Your roadmap has a sentence or two per phase. That's not enough context to build something the way *you* imagine it. This step captures your preferences before anything gets researched or planned.</p> <p>The system analyzes the phase and identifies gray areas based on what's being built:</p> <ul> <li><strong>Visual features</strong> → Layout, density, interactions, empty states</li> <li><strong>APIs/CLIs</strong> → Response format, flags, error handling, verbosity</li> <li><strong>Content systems</strong> → Structure, tone, depth, flow</li> <li><strong>Organization tasks</strong> → Grouping criteria, naming, duplicates, exceptions</li> </ul> <p>For each area you select, it asks until you're satisfied. The output — <code>CONTEXT.md</code> — feeds directly into the next two steps:</p> <p>1. <strong>Researcher reads it</strong> — Knows what patterns to investigate ("user wants card layout" → research card component libraries)</p> <p>2. <strong>Planner reads it</strong> — Knows what decisions are locked ("infinite scroll decided" → plan includes scroll handling)</p> <p>The deeper you go here, the more the system builds what you actually want. Skip it and you get reasonable defaults. Use it and you get *your* vision.</p> <p><strong>Creates:</strong> <code>{phase_num}-CONTEXT.md</code></p> <p>> <strong>Assumptions Mode:</strong> Prefer codebase analysis over questions? Set <code>workflow.discuss_mode</code> to <code>assumptions</code> in <code>/gsd:settings</code>. The system reads your code, surfaces what it would do and why, and only asks you to correct what's wrong. See <a href="docs/workflow-discuss-mode.md">Discuss Mode</a>.</p> <p>---</p> <h3>3. Plan Phase</h3> <pre>
 /gsd:plan-phase 1
-</pre>
-<p>The system:</p>
-<p>1. <strong>Researches</strong> — Investigates how to implement this phase, guided by your CONTEXT.md decisions</p>
-<p>2. <strong>Plans</strong> — Creates 2-3 atomic task plans with XML structure</p>
-<p>3. <strong>Verifies</strong> — Checks plans against requirements, loops until they pass</p>
-<p>Each plan is small enough to execute in a fresh context window. No degradation, no "I'll be more concise now."</p>
-<p><strong>Creates:</strong> <code>{phase_num}-RESEARCH.md</code>, <code>{phase_num}-{N}-PLAN.md</code></p>
-<p>---</p>
-<h3>4. Execute Phase</h3>
-<pre>
+</pre> <p>The system:</p> <p>1. <strong>Researches</strong> — Investigates how to implement this phase, guided by your CONTEXT.md decisions</p> <p>2. <strong>Plans</strong> — Creates 2-3 atomic task plans with XML structure</p> <p>3. <strong>Verifies</strong> — Checks plans against requirements, loops until they pass</p> <p>Each plan is small enough to execute in a fresh context window. No degradation, no "I'll be more concise now."</p> <p><strong>Creates:</strong> <code>{phase_num}-RESEARCH.md</code>, <code>{phase_num}-{N}-PLAN.md</code></p> <p>---</p> <h3>4. Execute Phase</h3> <pre>
 /gsd:execute-phase 1
-</pre>
-<p>The system:</p>
-<p>1. <strong>Runs plans in waves</strong> — Parallel where possible, sequential when dependent</p>
-<p>2. <strong>Fresh context per plan</strong> — 200k tokens purely for implementation, zero accumulated garbage</p>
-<p>3. <strong>Commits per task</strong> — Every task gets its own atomic commit</p>
-<p>4. <strong>Verifies against goals</strong> — Checks the codebase delivers what the phase promised</p>
-<p>Walk away, come back to completed work with clean git history.</p>
-<p><strong>How Wave Execution Works:</strong></p>
-<p>Plans are grouped into "waves" based on dependencies. Within each wave, plans run in parallel. Waves run sequentially.</p>
-<pre>
+</pre> <p>The system:</p> <p>1. <strong>Runs plans in waves</strong> — Parallel where possible, sequential when dependent</p> <p>2. <strong>Fresh context per plan</strong> — 200k tokens purely for implementation, zero accumulated garbage</p> <p>3. <strong>Commits per task</strong> — Every task gets its own atomic commit</p> <p>4. <strong>Verifies against goals</strong> — Checks the codebase delivers what the phase promised</p> <p>Walk away, come back to completed work with clean git history.</p> <p><strong>How Wave Execution Works:</strong></p> <p>Plans are grouped into "waves" based on dependencies. Within each wave, plans run in parallel. Waves run sequentially.</p> <pre>
 ┌────────────────────────────────────────────────────────────────────┐
 │  PHASE EXECUTION                                                   │
 ├────────────────────────────────────────────────────────────────────┤
@@ -281,32 +134,9 @@ claude --dangerously-skip-permissions
 │                          Plan 05 needs Plans 03 + 04        │      │
 │                                                                    │
 └────────────────────────────────────────────────────────────────────┘
-</pre>
-<p><strong>Why waves matter:</strong></p>
-<ul>
-<li>Independent plans → Same wave → Run in parallel</li>
-<li>Dependent plans → Later wave → Wait for dependencies</li>
-<li>File conflicts → Sequential plans or same plan</li>
-</ul>
-<p>This is why "vertical slices" (Plan 01: User feature end-to-end) parallelize better than "horizontal layers" (Plan 01: All models, Plan 02: All APIs).</p>
-<p><strong>Creates:</strong> <code>{phase_num}-{N}-SUMMARY.md</code>, <code>{phase_num}-VERIFICATION.md</code></p>
-<p>---</p>
-<h3>5. Verify Work</h3>
-<pre>
+</pre> <p><strong>Why waves matter:</strong></p> <ul> <li>Independent plans → Same wave → Run in parallel</li> <li>Dependent plans → Later wave → Wait for dependencies</li> <li>File conflicts → Sequential plans or same plan</li> </ul> <p>This is why "vertical slices" (Plan 01: User feature end-to-end) parallelize better than "horizontal layers" (Plan 01: All models, Plan 02: All APIs).</p> <p><strong>Creates:</strong> <code>{phase_num}-{N}-SUMMARY.md</code>, <code>{phase_num}-VERIFICATION.md</code></p> <p>---</p> <h3>5. Verify Work</h3> <pre>
 /gsd:verify-work 1
-</pre>
-<p><strong>This is where you confirm it actually works.</strong></p>
-<p>Automated verification checks that code exists and tests pass. But does the feature *work* the way you expected? This is your chance to use it.</p>
-<p>The system:</p>
-<p>1. <strong>Extracts testable deliverables</strong> — What you should be able to do now</p>
-<p>2. <strong>Walks you through one at a time</strong> — "Can you log in with email?" Yes/no, or describe what's wrong</p>
-<p>3. <strong>Diagnoses failures automatically</strong> — Spawns debug agents to find root causes</p>
-<p>4. <strong>Creates verified fix plans</strong> — Ready for immediate re-execution</p>
-<p>If everything passes, you move on. If something's broken, you don't manually debug — you just run <code>/gsd:execute-phase</code> again with the fix plans it created.</p>
-<p><strong>Creates:</strong> <code>{phase_num}-UAT.md</code>, fix plans if issues found</p>
-<p>---</p>
-<h3>6. Repeat → Ship → Complete → Next Milestone</h3>
-<pre>
+</pre> <p><strong>This is where you confirm it actually works.</strong></p> <p>Automated verification checks that code exists and tests pass. But does the feature *work* the way you expected? This is your chance to use it.</p> <p>The system:</p> <p>1. <strong>Extracts testable deliverables</strong> — What you should be able to do now</p> <p>2. <strong>Walks you through one at a time</strong> — "Can you log in with email?" Yes/no, or describe what's wrong</p> <p>3. <strong>Diagnoses failures automatically</strong> — Spawns debug agents to find root causes</p> <p>4. <strong>Creates verified fix plans</strong> — Ready for immediate re-execution</p> <p>If everything passes, you move on. If something's broken, you don't manually debug — you just run <code>/gsd:execute-phase</code> again with the fix plans it created.</p> <p><strong>Creates:</strong> <code>{phase_num}-UAT.md</code>, fix plans if issues found</p> <p>---</p> <h3>6. Repeat → Ship → Complete → Next Milestone</h3> <pre>
 /gsd:discuss-phase 2
 /gsd:plan-phase 2
 /gsd:execute-phase 2
@@ -315,60 +145,14 @@ claude --dangerously-skip-permissions
 ...
 /gsd:complete-milestone
 /gsd:new-milestone
-</pre>
-<p>Or let GSD figure out the next step automatically:</p>
-<pre>
+</pre> <p>Or let GSD figure out the next step automatically:</p> <pre>
 /gsd:next                    # Auto-detect and run next step
-</pre>
-<p>Loop <strong>discuss → plan → execute → verify → ship</strong> until milestone complete.</p>
-<p>If you want faster intake during discussion, use <code>/gsd:discuss-phase <n> --batch</code> to answer a small grouped set of questions at once instead of one-by-one. Use <code>--chain</code> to auto-chain discuss into plan+execute without stopping between steps.</p>
-<p>Each phase gets your input (discuss), proper research (plan), clean execution (execute), and human verification (verify). Context stays fresh. Quality stays high.</p>
-<p>When all phases are done, <code>/gsd:complete-milestone</code> archives the milestone and tags the release.</p>
-<p>Then <code>/gsd:new-milestone</code> starts the next version — same flow as <code>new-project</code> but for your existing codebase. You describe what you want to build next, the system researches the domain, you scope requirements, and it creates a fresh roadmap. Each milestone is a clean cycle: define → build → ship.</p>
-<p>---</p>
-<h3>Quick Mode</h3>
-<pre>
+</pre> <p>Loop <strong>discuss → plan → execute → verify → ship</strong> until milestone complete.</p> <p>If you want faster intake during discussion, use <code>/gsd:discuss-phase <n> --batch</n></code> to answer a small grouped set of questions at once instead of one-by-one. Use <code>--chain</code> to auto-chain discuss into plan+execute without stopping between steps.</p> <p>Each phase gets your input (discuss), proper research (plan), clean execution (execute), and human verification (verify). Context stays fresh. Quality stays high.</p> <p>When all phases are done, <code>/gsd:complete-milestone</code> archives the milestone and tags the release.</p> <p>Then <code>/gsd:new-milestone</code> starts the next version — same flow as <code>new-project</code> but for your existing codebase. You describe what you want to build next, the system researches the domain, you scope requirements, and it creates a fresh roadmap. Each milestone is a clean cycle: define → build → ship.</p> <p>---</p> <h3>Quick Mode</h3> <pre>
 /gsd:quick
-</pre>
-<p><strong>For ad-hoc tasks that don't need full planning.</strong></p>
-<p>Quick mode gives you GSD guarantees (atomic commits, state tracking) with a faster path:</p>
-<ul>
-<li><strong>Same agents</strong> — Planner + executor, same quality</li>
-<li><strong>Skips optional steps</strong> — No research, no plan checker, no verifier by default</li>
-<li><strong>Separate tracking</strong> — Lives in <code>.planning/quick/</code>, not phases</li>
-</ul>
-<p><strong><code>--discuss</code> flag:</strong> Lightweight discussion to surface gray areas before planning.</p>
-<p><strong><code>--research</code> flag:</strong> Spawns a focused researcher before planning. Investigates implementation approaches, library options, and pitfalls. Use when you're unsure how to approach a task.</p>
-<p><strong><code>--full</code> flag:</strong> Enables all phases — discussion + research + plan-checking + verification. The full GSD pipeline in quick-task form.</p>
-<p><strong><code>--validate</code> flag:</strong> Enables plan-checking + post-execution verification only (the previous <code>--full</code> behavior).</p>
-<p>Flags are composable: <code>--discuss --research --validate</code> gives discussion + research + plan-checking + verification.</p>
-<pre>
+</pre> <p><strong>For ad-hoc tasks that don't need full planning.</strong></p> <p>Quick mode gives you GSD guarantees (atomic commits, state tracking) with a faster path:</p> <ul> <li><strong>Same agents</strong> — Planner + executor, same quality</li> <li><strong>Skips optional steps</strong> — No research, no plan checker, no verifier by default</li> <li><strong>Separate tracking</strong> — Lives in <code>.planning/quick/</code>, not phases</li> </ul> <p><strong><code>--discuss</code> flag:</strong> Lightweight discussion to surface gray areas before planning.</p> <p><strong><code>--research</code> flag:</strong> Spawns a focused researcher before planning. Investigates implementation approaches, library options, and pitfalls. Use when you're unsure how to approach a task.</p> <p><strong><code>--full</code> flag:</strong> Enables all phases — discussion + research + plan-checking + verification. The full GSD pipeline in quick-task form.</p> <p><strong><code>--validate</code> flag:</strong> Enables plan-checking + post-execution verification only (the previous <code>--full</code> behavior).</p> <p>Flags are composable: <code>--discuss --research --validate</code> gives discussion + research + plan-checking + verification.</p> <pre>
 /gsd:quick
 &gt; What do you want to do? &quot;Add dark mode toggle to settings&quot;
-</pre>
-<p><strong>Creates:</strong> <code>.planning/quick/001-add-dark-mode-toggle/PLAN.md</code>, <code>SUMMARY.md</code></p>
-<p>---</p>
-<h2>Why It Works</h2>
-<h3>Context Engineering</h3>
-<p>Claude Code is incredibly powerful *if* you give it the context it needs. Most people don't.</p>
-<p>GSD handles it for you:</p>
-<table>
-<tr><th>File</th><th>What it does</th></tr>
-<tr><th>`PROJECT.md`</th><th>Project vision, always loaded</th></tr>
-<tr><th>`research/`</th><th>Ecosystem knowledge (stack, features, architecture, pitfalls)</th></tr>
-<tr><th>`REQUIREMENTS.md`</th><th>Scoped v1/v2 requirements with phase traceability</th></tr>
-<tr><th>`ROADMAP.md`</th><th>Where you&#x27;re going, what&#x27;s done</th></tr>
-<tr><th>`STATE.md`</th><th>Decisions, blockers, position — memory across sessions</th></tr>
-<tr><th>`PLAN.md`</th><th>Atomic task with XML structure, verification steps</th></tr>
-<tr><th>`SUMMARY.md`</th><th>What happened, what changed, committed to history</th></tr>
-<tr><th>`todos/`</th><th>Captured ideas and tasks for later work</th></tr>
-<tr><th>`threads/`</th><th>Persistent context threads for cross-session work</th></tr>
-<tr><th>`seeds/`</th><th>Forward-looking ideas that surface at the right milestone</th></tr>
-</table>
-<p>Size limits based on where Claude's quality degrades. Stay under, get consistent excellence.</p>
-<h3>XML Prompt Formatting</h3>
-<p>Every plan is structured XML optimized for Claude:</p>
-<pre>
+</pre> <p><strong>Creates:</strong> <code>.planning/quick/001-add-dark-mode-toggle/PLAN.md</code>, <code>SUMMARY.md</code></p> <p>---</p> <h2>Why It Works</h2> <h3>Context Engineering</h3> <p>Claude Code is incredibly powerful *if* you give it the context it needs. Most people don't.</p> <p>GSD handles it for you:</p> <table> <tr><th>File</th><th>What it does</th></tr> <tr><th>`PROJECT.md`</th><th>Project vision, always loaded</th></tr> <tr><th>`research/`</th><th>Ecosystem knowledge (stack, features, architecture, pitfalls)</th></tr> <tr><th>`REQUIREMENTS.md`</th><th>Scoped v1/v2 requirements with phase traceability</th></tr> <tr><th>`ROADMAP.md`</th><th>Where you&#x27;re going, what&#x27;s done</th></tr> <tr><th>`STATE.md`</th><th>Decisions, blockers, position — memory across sessions</th></tr> <tr><th>`PLAN.md`</th><th>Atomic task with XML structure, verification steps</th></tr> <tr><th>`SUMMARY.md`</th><th>What happened, what changed, committed to history</th></tr> <tr><th>`todos/`</th><th>Captured ideas and tasks for later work</th></tr> <tr><th>`threads/`</th><th>Persistent context threads for cross-session work</th></tr> <tr><th>`seeds/`</th><th>Forward-looking ideas that surface at the right milestone</th></tr> </table> <p>Size limits based on where Claude's quality degrades. Stay under, get consistent excellence.</p> <h3>XML Prompt Formatting</h3> <p>Every plan is structured XML optimized for Claude:</p> <pre>
 &lt;task type=&quot;auto&quot;&gt;
   &lt;name&gt;Create login endpoint&lt;/name&gt;
   &lt;files&gt;src/app/api/auth/login/route.ts&lt;/files&gt;
@@ -380,239 +164,14 @@ claude --dangerously-skip-permissions
   &lt;verify&gt;curl -X POST localhost:3000/api/auth/login returns 200 + Set-Cookie&lt;/verify&gt;
   &lt;done&gt;Valid credentials return cookie, invalid return 401&lt;/done&gt;
 &lt;/task&gt;
-</pre>
-<p>Precise instructions. No guessing. Verification built in.</p>
-<h3>Multi-Agent Orchestration</h3>
-<p>Every stage uses the same pattern: a thin orchestrator spawns specialized agents, collects results, and routes to the next step.</p>
-<table>
-<tr><th>Stage</th><th>Orchestrator does</th><th>Agents do</th></tr>
-<tr><th>Research</th><th>Coordinates, presents findings</th><th>4 parallel researchers investigate stack, features, architecture, pitfalls</th></tr>
-<tr><th>Planning</th><th>Validates, manages iteration</th><th>Planner creates plans, checker verifies, loop until pass</th></tr>
-<tr><th>Execution</th><th>Groups into waves, tracks progress</th><th>Executors implement in parallel, each with fresh 200k context</th></tr>
-<tr><th>Verification</th><th>Presents results, routes next</th><th>Verifier checks codebase against goals, debuggers diagnose failures</th></tr>
-</table>
-<p>The orchestrator never does heavy lifting. It spawns agents, waits, integrates results.</p>
-<p><strong>The result:</strong> You can run an entire phase — deep research, multiple plans created and verified, thousands of lines of code written across parallel executors, automated verification against goals — and your main context window stays at 30-40%. The work happens in fresh subagent contexts. Your session stays fast and responsive.</p>
-<h3>Atomic Git Commits</h3>
-<p>Each task gets its own commit immediately after completion:</p>
-<pre>
+</pre> <p>Precise instructions. No guessing. Verification built in.</p> <h3>Multi-Agent Orchestration</h3> <p>Every stage uses the same pattern: a thin orchestrator spawns specialized agents, collects results, and routes to the next step.</p> <table> <tr><th>Stage</th><th>Orchestrator does</th><th>Agents do</th></tr> <tr><th>Research</th><th>Coordinates, presents findings</th><th>4 parallel researchers investigate stack, features, architecture, pitfalls</th></tr> <tr><th>Planning</th><th>Validates, manages iteration</th><th>Planner creates plans, checker verifies, loop until pass</th></tr> <tr><th>Execution</th><th>Groups into waves, tracks progress</th><th>Executors implement in parallel, each with fresh 200k context</th></tr> <tr><th>Verification</th><th>Presents results, routes next</th><th>Verifier checks codebase against goals, debuggers diagnose failures</th></tr> </table> <p>The orchestrator never does heavy lifting. It spawns agents, waits, integrates results.</p> <p><strong>The result:</strong> You can run an entire phase — deep research, multiple plans created and verified, thousands of lines of code written across parallel executors, automated verification against goals — and your main context window stays at 30-40%. The work happens in fresh subagent contexts. Your session stays fast and responsive.</p> <h3>Atomic Git Commits</h3> <p>Each task gets its own commit immediately after completion:</p> <pre>
 abc123f docs(08-02): complete user registration plan
 def456g feat(08-02): add email confirmation flow
 hij789k feat(08-02): implement password hashing
 lmn012o feat(08-02): create registration endpoint
-</pre>
-<p>> [!NOTE]</p>
-<p>> <strong>Benefits:</strong> Git bisect finds exact failing task. Each task independently revertable. Clear history for Claude in future sessions. Better observability in AI-automated workflow.</p>
-<p>Every commit is surgical, traceable, and meaningful.</p>
-<h3>Modular by Design</h3>
-<ul>
-<li>Add phases to current milestone</li>
-<li>Insert urgent work between phases</li>
-<li>Complete milestones and start fresh</li>
-<li>Adjust plans without rebuilding everything</li>
-</ul>
-<p>You're never locked in. The system adapts.</p>
-<p>---</p>
-<h2>Commands</h2>
-<h3>Core Workflow</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:new-project [--auto]`</th><th>Full initialization: questions → research → requirements → roadmap</th></tr>
-<tr><th>`/gsd:discuss-phase [N] [--auto] [--analyze] [--chain]`</th><th>Capture implementation decisions before planning (`--analyze` adds trade-off analysis, `--chain` auto-chains into plan+execute)</th></tr>
-<tr><th>`/gsd:plan-phase [N] [--auto] [--reviews]`</th><th>Research + plan + verify for a phase (`--reviews` loads codebase review findings)</th></tr>
-<tr><th>`/gsd:execute-phase &lt;N&gt;`</th><th>Execute all plans in parallel waves, verify when complete</th></tr>
-<tr><th>`/gsd:verify-work [N]`</th><th>Manual user acceptance testing ¹</th></tr>
-<tr><th>`/gsd:ship [N] [--draft]`</th><th>Create PR from verified phase work with auto-generated body</th></tr>
-<tr><th>`/gsd:next`</th><th>Automatically advance to the next logical workflow step</th></tr>
-<tr><th>`/gsd:fast &lt;text&gt;`</th><th>Inline trivial tasks — skips planning entirely, executes immediately</th></tr>
-<tr><th>`/gsd:audit-milestone`</th><th>Verify milestone achieved its definition of done</th></tr>
-<tr><th>`/gsd:complete-milestone`</th><th>Archive milestone, tag release</th></tr>
-<tr><th>`/gsd:new-milestone [name]`</th><th>Start next version: questions → research → requirements → roadmap</th></tr>
-<tr><th>`/gsd:forensics [desc]`</th><th>Post-mortem investigation of failed workflow runs (diagnoses stuck loops, missing artifacts, git anomalies)</th></tr>
-<tr><th>`/gsd:milestone-summary [version]`</th><th>Generate comprehensive project summary for team onboarding and review</th></tr>
-</table>
-<h3>Workstreams</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:workstreams list`</th><th>Show all workstreams and their status</th></tr>
-<tr><th>`/gsd:workstreams create &lt;name&gt;`</th><th>Create a namespaced workstream for parallel milestone work</th></tr>
-<tr><th>`/gsd:workstreams switch &lt;name&gt;`</th><th>Switch active workstream</th></tr>
-<tr><th>`/gsd:workstreams complete &lt;name&gt;`</th><th>Complete and merge a workstream</th></tr>
-</table>
-<h3>Multi-Project Workspaces</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:new-workspace`</th><th>Create isolated workspace with repo copies (worktrees or clones)</th></tr>
-<tr><th>`/gsd:list-workspaces`</th><th>Show all GSD workspaces and their status</th></tr>
-<tr><th>`/gsd:remove-workspace`</th><th>Remove workspace and clean up worktrees</th></tr>
-</table>
-<h3>UI Design</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:ui-phase [N]`</th><th>Generate UI design contract (UI-SPEC.md) for frontend phases</th></tr>
-<tr><th>`/gsd:ui-review [N]`</th><th>Retroactive 6-pillar visual audit of implemented frontend code</th></tr>
-</table>
-<h3>Navigation</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:progress`</th><th>Where am I? What&#x27;s next?</th></tr>
-<tr><th>`/gsd:next`</th><th>Auto-detect state and run the next step</th></tr>
-<tr><th>`/gsd:help`</th><th>Show all commands and usage guide</th></tr>
-<tr><th>`/gsd:update`</th><th>Update GSD with changelog preview</th></tr>
-<tr><th>`/gsd:join-discord`</th><th>Join the GSD Discord community</th></tr>
-<tr><th>`/gsd:manager`</th><th>Interactive command center for managing multiple phases</th></tr>
-</table>
-<h3>Brownfield</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:map-codebase [area]`</th><th>Analyze existing codebase before new-project</th></tr>
-</table>
-<h3>Phase Management</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:add-phase`</th><th>Append phase to roadmap</th></tr>
-<tr><th>`/gsd:insert-phase [N]`</th><th>Insert urgent work between phases</th></tr>
-<tr><th>`/gsd:remove-phase [N]`</th><th>Remove future phase, renumber</th></tr>
-<tr><th>`/gsd:list-phase-assumptions [N]`</th><th>See Claude&#x27;s intended approach before planning</th></tr>
-<tr><th>`/gsd:plan-milestone-gaps`</th><th>Create phases to close gaps from audit</th></tr>
-</table>
-<h3>Session</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:pause-work`</th><th>Create handoff when stopping mid-phase (writes HANDOFF.json)</th></tr>
-<tr><th>`/gsd:resume-work`</th><th>Restore from last session</th></tr>
-<tr><th>`/gsd:session-report`</th><th>Generate session summary with work performed and outcomes</th></tr>
-</table>
-<h3>Workstreams</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:workstreams`</th><th>Manage parallel workstreams (list, create, switch, status, progress, complete)</th></tr>
-</table>
-<h3>Code Quality</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:review`</th><th>Cross-AI peer review of current phase or branch</th></tr>
-<tr><th>`/gsd:secure-phase [N]`</th><th>Security enforcement with threat-model-anchored verification</th></tr>
-<tr><th>`/gsd:pr-branch`</th><th>Create clean PR branch filtering `.planning/` commits</th></tr>
-<tr><th>`/gsd:audit-uat`</th><th>Audit verification debt — find phases missing UAT</th></tr>
-<tr><th>`/gsd:docs-update`</th><th>Verified documentation generation with doc-writer and doc-verifier agents</th></tr>
-</table>
-<h3>Backlog &amp; Threads</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:plant-seed &lt;idea&gt;`</th><th>Capture forward-looking ideas with trigger conditions — surfaces at the right milestone</th></tr>
-<tr><th>`/gsd:add-backlog &lt;desc&gt;`</th><th>Add idea to backlog parking lot (999.x numbering, outside active sequence)</th></tr>
-<tr><th>`/gsd:review-backlog`</th><th>Review and promote backlog items to active milestone or remove stale entries</th></tr>
-<tr><th>`/gsd:thread [name]`</th><th>Persistent context threads — lightweight cross-session knowledge for work spanning multiple sessions</th></tr>
-</table>
-<h3>Utilities</h3>
-<table>
-<tr><th>Command</th><th>What it does</th></tr>
-<tr><th>`/gsd:settings`</th><th>Configure model profile and workflow agents</th></tr>
-<tr><th>`/gsd:set-profile &lt;profile&gt;`</th><th>Switch model profile (quality/balanced/budget/inherit)</th></tr>
-<tr><th>`/gsd:add-todo [desc]`</th><th>Capture idea for later</th></tr>
-<tr><th>`/gsd:check-todos`</th><th>List pending todos</th></tr>
-<tr><th>`/gsd:debug [desc]`</th><th>Systematic debugging with persistent state</th></tr>
-<tr><th>`/gsd:do &lt;text&gt;`</th><th>Route freeform text to the right GSD command automatically</th></tr>
-<tr><th>`/gsd:note &lt;text&gt;`</th><th>Zero-friction idea capture — append, list, or promote notes to todos</th></tr>
-<tr><th>`/gsd:quick [--full] [--validate] [--discuss] [--research]`</th><th>Execute ad-hoc task with GSD guarantees (`--full` enables all phases, `--validate` adds plan-checking and verification, `--discuss` gathers context first, `--research` investigates approaches before planning)</th></tr>
-<tr><th>`/gsd:health [--repair]`</th><th>Validate `.planning/` directory integrity, auto-repair with `--repair`</th></tr>
-<tr><th>`/gsd:stats`</th><th>Display project statistics — phases, plans, requirements, git metrics</th></tr>
-<tr><th>`/gsd:profile-user [--questionnaire] [--refresh]`</th><th>Generate developer behavioral profile from session analysis for personalized responses</th></tr>
-</table>
-<p><sup>¹ Contributed by reddit user OracleGreyBeard</sup></p>
-<p>---</p>
-<h2>Configuration</h2>
-<p>GSD stores project settings in <code>.planning/config.json</code>. Configure during <code>/gsd:new-project</code> or update later with <code>/gsd:settings</code>. For the full config schema, workflow toggles, git branching options, and per-agent model breakdown, see the <a href="docs/USER-GUIDE.md#configuration-reference">User Guide</a>.</p>
-<h3>Core Settings</h3>
-<table>
-<tr><th>Setting</th><th>Options</th><th>Default</th><th>What it controls</th></tr>
-<tr><th>`mode`</th><th>`yolo`, `interactive`</th><th>`interactive`</th><th>Auto-approve vs confirm at each step</th></tr>
-<tr><th>`granularity`</th><th>`coarse`, `standard`, `fine`</th><th>`standard`</th><th>Phase granularity — how finely scope is sliced (phases × plans)</th></tr>
-<tr><th>`project_code`</th><th>string</th><th>`&quot;&quot;`</th><th>Prefix phase directories with a project code</th></tr>
-</table>
-<h3>Model Profiles</h3>
-<p>Control which Claude model each agent uses. Balance quality vs token spend.</p>
-<table>
-<tr><th>Profile</th><th>Planning</th><th>Execution</th><th>Verification</th></tr>
-<tr><th>`quality`</th><th>Opus</th><th>Opus</th><th>Sonnet</th></tr>
-<tr><th>`balanced` (default)</th><th>Opus</th><th>Sonnet</th><th>Sonnet</th></tr>
-<tr><th>`budget`</th><th>Sonnet</th><th>Sonnet</th><th>Haiku</th></tr>
-<tr><th>`inherit`</th><th>Inherit</th><th>Inherit</th><th>Inherit</th></tr>
-</table>
-<p>Switch profiles:</p>
-<pre>
+</pre> <p>> [!NOTE]</p> <p>> <strong>Benefits:</strong> Git bisect finds exact failing task. Each task independently revertable. Clear history for Claude in future sessions. Better observability in AI-automated workflow.</p> <p>Every commit is surgical, traceable, and meaningful.</p> <h3>Modular by Design</h3> <ul> <li>Add phases to current milestone</li> <li>Insert urgent work between phases</li> <li>Complete milestones and start fresh</li> <li>Adjust plans without rebuilding everything</li> </ul> <p>You're never locked in. The system adapts.</p> <p>---</p> <h2>Commands</h2> <h3>Core Workflow</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:new-project [--auto]`</th><th>Full initialization: questions → research → requirements → roadmap</th></tr> <tr><th>`/gsd:discuss-phase [N] [--auto] [--analyze] [--chain]`</th><th>Capture implementation decisions before planning (`--analyze` adds trade-off analysis, `--chain` auto-chains into plan+execute)</th></tr> <tr><th>`/gsd:plan-phase [N] [--auto] [--reviews]`</th><th>Research + plan + verify for a phase (`--reviews` loads codebase review findings)</th></tr> <tr><th>`/gsd:execute-phase &lt;N&gt;`</th><th>Execute all plans in parallel waves, verify when complete</th></tr> <tr><th>`/gsd:verify-work [N]`</th><th>Manual user acceptance testing ¹</th></tr> <tr><th>`/gsd:ship [N] [--draft]`</th><th>Create PR from verified phase work with auto-generated body</th></tr> <tr><th>`/gsd:next`</th><th>Automatically advance to the next logical workflow step</th></tr> <tr><th>`/gsd:fast &lt;text&gt;`</th><th>Inline trivial tasks — skips planning entirely, executes immediately</th></tr> <tr><th>`/gsd:audit-milestone`</th><th>Verify milestone achieved its definition of done</th></tr> <tr><th>`/gsd:complete-milestone`</th><th>Archive milestone, tag release</th></tr> <tr><th>`/gsd:new-milestone [name]`</th><th>Start next version: questions → research → requirements → roadmap</th></tr> <tr><th>`/gsd:forensics [desc]`</th><th>Post-mortem investigation of failed workflow runs (diagnoses stuck loops, missing artifacts, git anomalies)</th></tr> <tr><th>`/gsd:milestone-summary [version]`</th><th>Generate comprehensive project summary for team onboarding and review</th></tr> </table> <h3>Workstreams</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:workstreams list`</th><th>Show all workstreams and their status</th></tr> <tr><th>`/gsd:workstreams create &lt;name&gt;`</th><th>Create a namespaced workstream for parallel milestone work</th></tr> <tr><th>`/gsd:workstreams switch &lt;name&gt;`</th><th>Switch active workstream</th></tr> <tr><th>`/gsd:workstreams complete &lt;name&gt;`</th><th>Complete and merge a workstream</th></tr> </table> <h3>Multi-Project Workspaces</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:new-workspace`</th><th>Create isolated workspace with repo copies (worktrees or clones)</th></tr> <tr><th>`/gsd:list-workspaces`</th><th>Show all GSD workspaces and their status</th></tr> <tr><th>`/gsd:remove-workspace`</th><th>Remove workspace and clean up worktrees</th></tr> </table> <h3>UI Design</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:ui-phase [N]`</th><th>Generate UI design contract (UI-SPEC.md) for frontend phases</th></tr> <tr><th>`/gsd:ui-review [N]`</th><th>Retroactive 6-pillar visual audit of implemented frontend code</th></tr> </table> <h3>Navigation</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:progress`</th><th>Where am I? What&#x27;s next?</th></tr> <tr><th>`/gsd:next`</th><th>Auto-detect state and run the next step</th></tr> <tr><th>`/gsd:help`</th><th>Show all commands and usage guide</th></tr> <tr><th>`/gsd:update`</th><th>Update GSD with changelog preview</th></tr> <tr><th>`/gsd:join-discord`</th><th>Join the GSD Discord community</th></tr> <tr><th>`/gsd:manager`</th><th>Interactive command center for managing multiple phases</th></tr> </table> <h3>Brownfield</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:map-codebase [area]`</th><th>Analyze existing codebase before new-project</th></tr> </table> <h3>Phase Management</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:add-phase`</th><th>Append phase to roadmap</th></tr> <tr><th>`/gsd:insert-phase [N]`</th><th>Insert urgent work between phases</th></tr> <tr><th>`/gsd:remove-phase [N]`</th><th>Remove future phase, renumber</th></tr> <tr><th>`/gsd:list-phase-assumptions [N]`</th><th>See Claude&#x27;s intended approach before planning</th></tr> <tr><th>`/gsd:plan-milestone-gaps`</th><th>Create phases to close gaps from audit</th></tr> </table> <h3>Session</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:pause-work`</th><th>Create handoff when stopping mid-phase (writes HANDOFF.json)</th></tr> <tr><th>`/gsd:resume-work`</th><th>Restore from last session</th></tr> <tr><th>`/gsd:session-report`</th><th>Generate session summary with work performed and outcomes</th></tr> </table> <h3>Workstreams</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:workstreams`</th><th>Manage parallel workstreams (list, create, switch, status, progress, complete)</th></tr> </table> <h3>Code Quality</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:review`</th><th>Cross-AI peer review of current phase or branch</th></tr> <tr><th>`/gsd:secure-phase [N]`</th><th>Security enforcement with threat-model-anchored verification</th></tr> <tr><th>`/gsd:pr-branch`</th><th>Create clean PR branch filtering `.planning/` commits</th></tr> <tr><th>`/gsd:audit-uat`</th><th>Audit verification debt — find phases missing UAT</th></tr> <tr><th>`/gsd:docs-update`</th><th>Verified documentation generation with doc-writer and doc-verifier agents</th></tr> </table> <h3>Backlog &amp; Threads</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:plant-seed &lt;idea&gt;`</th><th>Capture forward-looking ideas with trigger conditions — surfaces at the right milestone</th></tr> <tr><th>`/gsd:add-backlog &lt;desc&gt;`</th><th>Add idea to backlog parking lot (999.x numbering, outside active sequence)</th></tr> <tr><th>`/gsd:review-backlog`</th><th>Review and promote backlog items to active milestone or remove stale entries</th></tr> <tr><th>`/gsd:thread [name]`</th><th>Persistent context threads — lightweight cross-session knowledge for work spanning multiple sessions</th></tr> </table> <h3>Utilities</h3> <table> <tr><th>Command</th><th>What it does</th></tr> <tr><th>`/gsd:settings`</th><th>Configure model profile and workflow agents</th></tr> <tr><th>`/gsd:set-profile &lt;profile&gt;`</th><th>Switch model profile (quality/balanced/budget/inherit)</th></tr> <tr><th>`/gsd:add-todo [desc]`</th><th>Capture idea for later</th></tr> <tr><th>`/gsd:check-todos`</th><th>List pending todos</th></tr> <tr><th>`/gsd:debug [desc]`</th><th>Systematic debugging with persistent state</th></tr> <tr><th>`/gsd:do &lt;text&gt;`</th><th>Route freeform text to the right GSD command automatically</th></tr> <tr><th>`/gsd:note &lt;text&gt;`</th><th>Zero-friction idea capture — append, list, or promote notes to todos</th></tr> <tr><th>`/gsd:quick [--full] [--validate] [--discuss] [--research]`</th><th>Execute ad-hoc task with GSD guarantees (`--full` enables all phases, `--validate` adds plan-checking and verification, `--discuss` gathers context first, `--research` investigates approaches before planning)</th></tr> <tr><th>`/gsd:health [--repair]`</th><th>Validate `.planning/` directory integrity, auto-repair with `--repair`</th></tr> <tr><th>`/gsd:stats`</th><th>Display project statistics — phases, plans, requirements, git metrics</th></tr> <tr><th>`/gsd:profile-user [--questionnaire] [--refresh]`</th><th>Generate developer behavioral profile from session analysis for personalized responses</th></tr> </table> <p><sup>¹ Contributed by reddit user OracleGreyBeard</sup></p> <p>---</p> <h2>Configuration</h2> <p>GSD stores project settings in <code>.planning/config.json</code>. Configure during <code>/gsd:new-project</code> or update later with <code>/gsd:settings</code>. For the full config schema, workflow toggles, git branching options, and per-agent model breakdown, see the <a href="docs/USER-GUIDE.md#configuration-reference">User Guide</a>.</p> <h3>Core Settings</h3> <table> <tr><th>Setting</th><th>Options</th><th>Default</th><th>What it controls</th></tr> <tr><th>`mode`</th><th>`yolo`, `interactive`</th><th>`interactive`</th><th>Auto-approve vs confirm at each step</th></tr> <tr><th>`granularity`</th><th>`coarse`, `standard`, `fine`</th><th>`standard`</th><th>Phase granularity — how finely scope is sliced (phases × plans)</th></tr> <tr><th>`project_code`</th><th>string</th><th>`&quot;&quot;`</th><th>Prefix phase directories with a project code</th></tr> </table> <h3>Model Profiles</h3> <p>Control which Claude model each agent uses. Balance quality vs token spend.</p> <table> <tr><th>Profile</th><th>Planning</th><th>Execution</th><th>Verification</th></tr> <tr><th>`quality`</th><th>Opus</th><th>Opus</th><th>Sonnet</th></tr> <tr><th>`balanced` (default)</th><th>Opus</th><th>Sonnet</th><th>Sonnet</th></tr> <tr><th>`budget`</th><th>Sonnet</th><th>Sonnet</th><th>Haiku</th></tr> <tr><th>`inherit`</th><th>Inherit</th><th>Inherit</th><th>Inherit</th></tr> </table> <p>Switch profiles:</p> <pre>
 /gsd:set-profile budget
-</pre>
-<p>Use <code>inherit</code> when using non-Anthropic providers (OpenRouter, local models) or to follow the current runtime model selection (e.g. OpenCode <code>/model</code>).</p>
-<p>Or configure via <code>/gsd:settings</code>.</p>
-<h3>Workflow Agents</h3>
-<p>These spawn additional agents during planning/execution. They improve quality but add tokens and time.</p>
-<table>
-<tr><th>Setting</th><th>Default</th><th>What it does</th></tr>
-<tr><th>`workflow.research`</th><th>`true`</th><th>Researches domain before planning each phase</th></tr>
-<tr><th>`workflow.plan_check`</th><th>`true`</th><th>Verifies plans achieve phase goals before execution</th></tr>
-<tr><th>`workflow.verifier`</th><th>`true`</th><th>Confirms must-haves were delivered after execution</th></tr>
-<tr><th>`workflow.auto_advance`</th><th>`false`</th><th>Auto-chain discuss → plan → execute without stopping</th></tr>
-<tr><th>`workflow.research_before_questions`</th><th>`false`</th><th>Run research before discussion questions instead of after</th></tr>
-<tr><th>`workflow.discuss_mode`</th><th>`&#x27;discuss&#x27;`</th><th>Discussion mode: `discuss` (interview), `assumptions` (codebase-first)</th></tr>
-<tr><th>`workflow.skip_discuss`</th><th>`false`</th><th>Skip discuss-phase in autonomous mode</th></tr>
-<tr><th>`workflow.text_mode`</th><th>`false`</th><th>Text-only mode for remote sessions (no TUI menus)</th></tr>
-<tr><th>`workflow.use_worktrees`</th><th>`true`</th><th>Toggle worktree isolation for execution</th></tr>
-</table>
-<p>Use <code>/gsd:settings</code> to toggle these, or override per-invocation:</p>
-<ul>
-<li><code>/gsd:plan-phase --skip-research</code></li>
-<li><code>/gsd:plan-phase --skip-verify</code></li>
-</ul>
-<h3>Execution</h3>
-<table>
-<tr><th>Setting</th><th>Default</th><th>What it controls</th></tr>
-<tr><th>`parallelization.enabled`</th><th>`true`</th><th>Run independent plans simultaneously</th></tr>
-<tr><th>`planning.commit_docs`</th><th>`true`</th><th>Track `.planning/` in git</th></tr>
-<tr><th>`hooks.context_warnings`</th><th>`true`</th><th>Show context window usage warnings</th></tr>
-</table>
-<h3>Agent Skills</h3>
-<p>Inject project-specific skills into subagents during execution.</p>
-<table>
-<tr><th>Setting</th><th>Type</th><th>What it does</th></tr>
-<tr><th>`agent_skills.&lt;agent_type&gt;`</th><th>`string[]`</th><th>Paths to skill directories loaded into that agent type at spawn time</th></tr>
-</table>
-<p>Skills are injected as <code><agent_skills></code> blocks in agent prompts, giving subagents access to project-specific knowledge.</p>
-<h3>Git Branching</h3>
-<p>Control how GSD handles branches during execution.</p>
-<table>
-<tr><th>Setting</th><th>Options</th><th>Default</th><th>What it does</th></tr>
-<tr><th>`git.branching_strategy`</th><th>`none`, `phase`, `milestone`</th><th>`none`</th><th>Branch creation strategy</th></tr>
-<tr><th>`git.phase_branch_template`</th><th>string</th><th>`gsd/phase-{phase}-{slug}`</th><th>Template for phase branches</th></tr>
-<tr><th>`git.milestone_branch_template`</th><th>string</th><th>`gsd/{milestone}-{slug}`</th><th>Template for milestone branches</th></tr>
-</table>
-<p><strong>Strategies:</strong></p>
-<ul>
-<li><strong><code>none</code></strong> — Commits to current branch (default GSD behavior)</li>
-<li><strong><code>phase</code></strong> — Creates a branch per phase, merges at phase completion</li>
-<li><strong><code>milestone</code></strong> — Creates one branch for entire milestone, merges at completion</li>
-</ul>
-<p>At milestone completion, GSD offers squash merge (recommended) or merge with history.</p>
-<p>---</p>
-<h2>Security</h2>
-<h3>Built-in Security Hardening</h3>
-<p>GSD includes defense-in-depth security since v1.27:</p>
-<ul>
-<li><strong>Path traversal prevention</strong> — All user-supplied file paths (<code>--text-file</code>, <code>--prd</code>) are validated to resolve within the project directory</li>
-<li><strong>Prompt injection detection</strong> — Centralized <code>security.cjs</code> module scans for injection patterns in user-supplied text before it enters planning artifacts</li>
-<li><strong>PreToolUse prompt guard hook</strong> — <code>gsd-prompt-guard</code> scans writes to <code>.planning/</code> for embedded injection vectors (advisory, not blocking)</li>
-<li><strong>Safe JSON parsing</strong> — Malformed <code>--fields</code> arguments are caught before they corrupt state</li>
-<li><strong>Shell argument validation</strong> — User text is sanitized before shell interpolation</li>
-<li><strong>CI-ready injection scanner</strong> — <code>prompt-injection-scan.test.cjs</code> scans all agent/workflow/command files for embedded injection vectors</li>
-</ul>
-<p>> [!NOTE]</p>
-<p>> Because GSD generates markdown files that become LLM system prompts, any user-controlled text flowing into planning artifacts is a potential indirect prompt injection vector. These protections are designed to catch such vectors at multiple layers.</p>
-<h3>Protecting Sensitive Files</h3>
-<p>GSD's codebase mapping and analysis commands read files to understand your project. <strong>Protect files containing secrets</strong> by adding them to Claude Code's deny list:</p>
-<p>1. Open Claude Code settings (<code>.claude/settings.json</code> or global)</p>
-<p>2. Add sensitive file patterns to the deny list:</p>
-<pre>
+</pre> <p>Use <code>inherit</code> when using non-Anthropic providers (OpenRouter, local models) or to follow the current runtime model selection (e.g. OpenCode <code>/model</code>).</p> <p>Or configure via <code>/gsd:settings</code>.</p> <h3>Workflow Agents</h3> <p>These spawn additional agents during planning/execution. They improve quality but add tokens and time.</p> <table> <tr><th>Setting</th><th>Default</th><th>What it does</th></tr> <tr><th>`workflow.research`</th><th>`true`</th><th>Researches domain before planning each phase</th></tr> <tr><th>`workflow.plan_check`</th><th>`true`</th><th>Verifies plans achieve phase goals before execution</th></tr> <tr><th>`workflow.verifier`</th><th>`true`</th><th>Confirms must-haves were delivered after execution</th></tr> <tr><th>`workflow.auto_advance`</th><th>`false`</th><th>Auto-chain discuss → plan → execute without stopping</th></tr> <tr><th>`workflow.research_before_questions`</th><th>`false`</th><th>Run research before discussion questions instead of after</th></tr> <tr><th>`workflow.discuss_mode`</th><th>`&#x27;discuss&#x27;`</th><th>Discussion mode: `discuss` (interview), `assumptions` (codebase-first)</th></tr> <tr><th>`workflow.skip_discuss`</th><th>`false`</th><th>Skip discuss-phase in autonomous mode</th></tr> <tr><th>`workflow.text_mode`</th><th>`false`</th><th>Text-only mode for remote sessions (no TUI menus)</th></tr> <tr><th>`workflow.use_worktrees`</th><th>`true`</th><th>Toggle worktree isolation for execution</th></tr> </table> <p>Use <code>/gsd:settings</code> to toggle these, or override per-invocation:</p> <ul> <li><code>/gsd:plan-phase --skip-research</code></li> <li><code>/gsd:plan-phase --skip-verify</code></li> </ul> <h3>Execution</h3> <table> <tr><th>Setting</th><th>Default</th><th>What it controls</th></tr> <tr><th>`parallelization.enabled`</th><th>`true`</th><th>Run independent plans simultaneously</th></tr> <tr><th>`planning.commit_docs`</th><th>`true`</th><th>Track `.planning/` in git</th></tr> <tr><th>`hooks.context_warnings`</th><th>`true`</th><th>Show context window usage warnings</th></tr> </table> <h3>Agent Skills</h3> <p>Inject project-specific skills into subagents during execution.</p> <table> <tr><th>Setting</th><th>Type</th><th>What it does</th></tr> <tr><th>`agent_skills.&lt;agent_type&gt;`</th><th>`string[]`</th><th>Paths to skill directories loaded into that agent type at spawn time</th></tr> </table> <p>Skills are injected as <code><agent_skills></agent_skills></code> blocks in agent prompts, giving subagents access to project-specific knowledge.</p> <h3>Git Branching</h3> <p>Control how GSD handles branches during execution.</p> <table> <tr><th>Setting</th><th>Options</th><th>Default</th><th>What it does</th></tr> <tr><th>`git.branching_strategy`</th><th>`none`, `phase`, `milestone`</th><th>`none`</th><th>Branch creation strategy</th></tr> <tr><th>`git.phase_branch_template`</th><th>string</th><th>`gsd/phase-{phase}-{slug}`</th><th>Template for phase branches</th></tr> <tr><th>`git.milestone_branch_template`</th><th>string</th><th>`gsd/{milestone}-{slug}`</th><th>Template for milestone branches</th></tr> </table> <p><strong>Strategies:</strong></p> <ul> <li><strong><code>none</code></strong> — Commits to current branch (default GSD behavior)</li> <li><strong><code>phase</code></strong> — Creates a branch per phase, merges at phase completion</li> <li><strong><code>milestone</code></strong> — Creates one branch for entire milestone, merges at completion</li> </ul> <p>At milestone completion, GSD offers squash merge (recommended) or merge with history.</p> <p>---</p> <h2>Security</h2> <h3>Built-in Security Hardening</h3> <p>GSD includes defense-in-depth security since v1.27:</p> <ul> <li><strong>Path traversal prevention</strong> — All user-supplied file paths (<code>--text-file</code>, <code>--prd</code>) are validated to resolve within the project directory</li> <li><strong>Prompt injection detection</strong> — Centralized <code>security.cjs</code> module scans for injection patterns in user-supplied text before it enters planning artifacts</li> <li><strong>PreToolUse prompt guard hook</strong> — <code>gsd-prompt-guard</code> scans writes to <code>.planning/</code> for embedded injection vectors (advisory, not blocking)</li> <li><strong>Safe JSON parsing</strong> — Malformed <code>--fields</code> arguments are caught before they corrupt state</li> <li><strong>Shell argument validation</strong> — User text is sanitized before shell interpolation</li> <li><strong>CI-ready injection scanner</strong> — <code>prompt-injection-scan.test.cjs</code> scans all agent/workflow/command files for embedded injection vectors</li> </ul> <p>> [!NOTE]</p> <p>> Because GSD generates markdown files that become LLM system prompts, any user-controlled text flowing into planning artifacts is a potential indirect prompt injection vector. These protections are designed to catch such vectors at multiple layers.</p> <h3>Protecting Sensitive Files</h3> <p>GSD's codebase mapping and analysis commands read files to understand your project. <strong>Protect files containing secrets</strong> by adding them to Claude Code's deny list:</p> <p>1. Open Claude Code settings (<code>.claude/settings.json</code> or global)</p> <p>2. Add sensitive file patterns to the deny list:</p> <pre>
 {
   &quot;permissions&quot;: {
     &quot;deny&quot;: [
@@ -625,36 +184,11 @@ lmn012o feat(08-02): create registration endpoint
     ]
   }
 }
-</pre>
-<p>This prevents Claude from reading these files entirely, regardless of what commands you run.</p>
-<p>> [!IMPORTANT]</p>
-<p>> GSD includes built-in protections against committing secrets, but defense-in-depth is best practice. Deny read access to sensitive files as a first line of defense.</p>
-<p>---</p>
-<h2>Troubleshooting</h2>
-<p><strong>Commands not found after install?</strong></p>
-<ul>
-<li>Restart your runtime to reload commands/skills</li>
-<li>Verify files exist in <code>~/.claude/skills/gsd-*/SKILL.md</code> (Claude Code 2.1.88+) or <code>~/.claude/commands/gsd/</code> (legacy)</li>
-<li>For Codex, verify skills exist in <code>~/.codex/skills/gsd-*/SKILL.md</code> (global) or <code>./.codex/skills/gsd-*/SKILL.md</code> (local)</li>
-</ul>
-<p><strong>Commands not working as expected?</strong></p>
-<ul>
-<li>Run <code>/gsd:help</code> to verify installation</li>
-<li>Re-run <code>npx get-shit-done-cc</code> to reinstall</li>
-</ul>
-<p><strong>Updating to the latest version?</strong></p>
-<pre>
+</pre> <p>This prevents Claude from reading these files entirely, regardless of what commands you run.</p> <p>> [!IMPORTANT]</p> <p>> GSD includes built-in protections against committing secrets, but defense-in-depth is best practice. Deny read access to sensitive files as a first line of defense.</p> <p>---</p> <h2>Troubleshooting</h2> <p><strong>Commands not found after install?</strong></p> <ul> <li>Restart your runtime to reload commands/skills</li> <li>Verify files exist in <code>~/.claude/skills/gsd-*/SKILL.md</code> (Claude Code 2.1.88+) or <code>~/.claude/commands/gsd/</code> (legacy)</li> <li>For Codex, verify skills exist in <code>~/.codex/skills/gsd-*/SKILL.md</code> (global) or <code>./.codex/skills/gsd-*/SKILL.md</code> (local)</li> </ul> <p><strong>Commands not working as expected?</strong></p> <ul> <li>Run <code>/gsd:help</code> to verify installation</li> <li>Re-run <code>npx get-shit-done-cc</code> to reinstall</li> </ul> <p><strong>Updating to the latest version?</strong></p> <pre>
 npx get-shit-done-cc@latest
-</pre>
-<p><strong>Using Docker or containerized environments?</strong></p>
-<p>If file reads fail with tilde paths (<code>~/.claude/...</code>), set <code>CLAUDE_CONFIG_DIR</code> before installing:</p>
-<pre>
+</pre> <p><strong>Using Docker or containerized environments?</strong></p> <p>If file reads fail with tilde paths (<code>~/.claude/...</code>), set <code>CLAUDE_CONFIG_DIR</code> before installing:</p> <pre>
 CLAUDE_CONFIG_DIR=/home/youruser/.claude npx get-shit-done-cc --global
-</pre>
-<p>This ensures absolute paths are used instead of <code>~</code> which may not expand correctly in containers.</p>
-<h3>Uninstalling</h3>
-<p>To remove GSD completely:</p>
-<pre>
+</pre> <p>This ensures absolute paths are used instead of <code>~</code> which may not expand correctly in containers.</p> <h3>Uninstalling</h3> <p>To remove GSD completely:</p> <pre>
 # Global installs
 npx get-shit-done-cc --claude --global --uninstall
 npx get-shit-done-cc --opencode --global --uninstall
@@ -678,33 +212,45 @@ npx get-shit-done-cc --cursor --local --uninstall
 npx get-shit-done-cc --windsurf --local --uninstall
 npx get-shit-done-cc --antigravity --local --uninstall
 npx get-shit-done-cc --augment --local --uninstall
-</pre>
-<p>This removes all GSD commands, agents, hooks, and settings while preserving your other configurations.</p>
-<p>---</p>
-<h2>Community Ports</h2>
-<p>OpenCode, Gemini CLI, Kilo, and Codex are now natively supported via <code>npx get-shit-done-cc</code>.</p>
-<p>These community ports pioneered multi-runtime support:</p>
-<table>
-<tr><th>Project</th><th>Platform</th><th>Description</th></tr>
-<tr><th>[gsd-opencode](https://github.com/rokicool/gsd-opencode)</th><th>OpenCode</th><th>Original OpenCode adaptation</th></tr>
-<tr><th>gsd-gemini (archived)</th><th>Gemini CLI</th><th>Original Gemini adaptation by uberfuzzy</th></tr>
-</table>
-<p>---</p>
-<h2>Star History</h2>
-<p><a href="https://star-history.com/#gsd-build/get-shit-done&Date"></p>
-<p><picture></p>
-<p><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=gsd-build/get-shit-done&type=Date&theme=dark" /></p>
-<p><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=gsd-build/get-shit-done&type=Date" /></p>
-<p></picture></p>
-<p></a></p>
-<p>---</p>
-<h2>License</h2>
-<p>MIT License. See <a href="LICENSE">LICENSE</a> for details.</p>
-<p>---</p>
-<p><div align="center"></p>
-<p><strong>Claude Code is powerful. GSD makes it reliable.</strong></p>
-<p></div></p>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-get-shit-done">arckhe-get-shit-done</a></div>
-</body>
-</html>
+</pre> <p>This removes all GSD commands, agents, hooks, and settings while preserving your other configurations.</p> <p>---</p> <h2>Community Ports</h2> <p>OpenCode, Gemini CLI, Kilo, and Codex are now natively supported via <code>npx get-shit-done-cc</code>.</p> <p>These community ports pioneered multi-runtime support:</p> <table> <tr><th>Project</th><th>Platform</th><th>Description</th></tr> <tr><th>[gsd-opencode](https://github.com/rokicool/gsd-opencode)</th><th>OpenCode</th><th>Original OpenCode adaptation</th></tr> <tr><th>gsd-gemini (archived)</th><th>Gemini CLI</th><th>Original Gemini adaptation by uberfuzzy</th></tr> </table> <p>---</p> <h2>Star History</h2> <p><a href="https://star-history.com/#gsd-build/get-shit-done&Date"></a></p> <p><picture></picture></p> <p></p><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=gsd-build/get-shit-done&type=Date&theme=dark"><p></p> <p></p><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=gsd-build/get-shit-done&type=Date"><p></p> <p></p> <p></p> <p>---</p> <h2>License</h2> <p>MIT License. See <a href="LICENSE">LICENSE</a> for details.</p> <p>---</p> <p></p><div align="center"><p></p> <p><strong>Claude Code is powerful. GSD makes it reliable.</strong></p> <p></p></div><p></p> </div> <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-get-shit-done">arckhe-get-shit-done</a></div> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
