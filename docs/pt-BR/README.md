@@ -15,7 +15,7 @@ Documentaçêo abrangente do framework Get Shit Done (GSD) — um sistema de met
 | [Ferramentas CLI](CLI-TOOLS.md) | Contribuidores, autores de agentes | API programática `gsd-tools.cjs` |
 | [Monitor de contexto](context-monitor.md) | Todos os usuários | Arquitetura de monitoramento da janela de contexto |
 | [Discuss Mode](workflow-discuss-mode.md) | Todos os usuários | Modo suposições vs entrevista no `discuss-phase` |
-| [Referências](https://linnoff88-dev.github.io/arckhe-get-shit-done/) | Todos os usuários | Guias complementares de decisêo, verificaçêo e padrões |
+| [Referências](https://linnoff88-dev.github.io/arckhe-get-shit-done/guia/) | Todos os usuários | Guias complementares de decisêo, verificaçêo e padrões |
 | [Superpowers](superpowers/) | Contribuidores | Planos e specs avançadas do projeto |
 
 ## Links rápidos

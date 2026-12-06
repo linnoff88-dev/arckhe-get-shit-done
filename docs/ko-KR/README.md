@@ -2,7 +2,7 @@
 
 Get Shit Done (GSD) 프레임워크의 종합 문서입니다. GSD는 AI 코딩 에이전트를 위한 메타 프롬프팅, 컨텍스트 엔지니어링, 스펙 기반 개발 시스템입니다.
 
-언어 버전: [English](README.md) · [Português (pt-BR)](https://linnoff88-dev.github.io/arckhe-get-shit-done/) · [日本語](https://linnoff88-dev.github.io/arckhe-get-shit-done/) · [简体中文](https://linnoff88-dev.github.io/arckhe-get-shit-done/) · [한국어](https://linnoff88-dev.github.io/arckhe-get-shit-done/)
+언어 버전: [English](README.md) · [Português (pt-BR)](https://linnoff88-dev.github.io/arckhe-get-shit-done/guia/) · [日本語](https://linnoff88-dev.github.io/arckhe-get-shit-done/guia/) · [简体中文](https://linnoff88-dev.github.io/arckhe-get-shit-done/guia/) · [한국어](https://linnoff88-dev.github.io/arckhe-get-shit-done/guia/)
 
 ## 문서 목차
 

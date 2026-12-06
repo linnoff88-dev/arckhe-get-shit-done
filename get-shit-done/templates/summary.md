@@ -112,7 +112,7 @@ _Note: TDD tasks may have multiple commits (test → feat → refactor)_
 ## User Setup Required
 
 [If USER-SETUP.md was generated:]
-**External services require manual configuration.** See [{phase}-USER-SETUP.md](https://linnoff88-dev.github.io/arckhe-get-shit-done/) for:
+**External services require manual configuration.** See [{phase}-USER-SETUP.md](https://linnoff88-dev.github.io/arckhe-get-shit-done/guia/) for:
 - Environment variables to add
 - Dashboard configuration steps
 - Verification commands

@@ -1,4 +1,4 @@
-[![arckhe-get-shit-done — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-get-shit-done/)
+[![arckhe-get-shit-done — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-get-shit-done/guia/)
 
 > [!WARNING]
 > **WORKAROUND FOR MISSING NPM UNTIL WE CAN PUBLISH AGAIN**
